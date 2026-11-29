@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-28T05:26:41.2512119Z",
+  "updatedAt": "2026-11-29T04:22:49.8374227Z",
   "files": [
     {
       "type": "json",
@@ -47,7 +47,7 @@
       "type": "json",
       "fileName": "TYT_Matematik.json",
       "path": "Resources/Raw/TYT_Matematik.json",
-      "hash": "C22D6FF50559BABE4CA0415602EEB263318CF057BE27DDD59EF79CCB61DBA87F"
+      "hash": "494F1DDD8CE89ADF16DD5A3A81874F14CAF79B1854E9A3C3A2F0C658B7432BC9"
     },
     {
       "type": "image",
@@ -4709,55 +4709,55 @@
       "type": "image",
       "fileName": "tyt_olasilik_013.png",
       "path": "Resources/Images/tyt_olasilik_013.png",
-      "hash": "B80001520525CC0F045D2CD35F57FD66E18CCE0BB393CED4D96BE53BDF6E4D0D"
+      "hash": "278943937114EC411B36954020ED83A61B8A7AF078BD629952E5D19612818828"
     },
     {
       "type": "image",
       "fileName": "tyt_olasilik_014.png",
       "path": "Resources/Images/tyt_olasilik_014.png",
-      "hash": "A0EB69C72F19A22385F162CC1DBDB14221BAD464DAA4348581094764C72FD95F"
+      "hash": "015143D23B066FC5F0FA80F1766D5E41353D831D8B03E119CE90B17BE654D852"
     },
     {
       "type": "image",
       "fileName": "tyt_olasilik_015.png",
       "path": "Resources/Images/tyt_olasilik_015.png",
-      "hash": "1165EA41A38669E53DBF92A2832D01A2B83EA4B901423CE0CFB4B08C8F116987"
+      "hash": "B80001520525CC0F045D2CD35F57FD66E18CCE0BB393CED4D96BE53BDF6E4D0D"
     },
     {
       "type": "image",
       "fileName": "tyt_olasilik_016.png",
       "path": "Resources/Images/tyt_olasilik_016.png",
-      "hash": "278943937114EC411B36954020ED83A61B8A7AF078BD629952E5D19612818828"
+      "hash": "A0EB69C72F19A22385F162CC1DBDB14221BAD464DAA4348581094764C72FD95F"
     },
     {
       "type": "image",
       "fileName": "tyt_olasilik_017.png",
       "path": "Resources/Images/tyt_olasilik_017.png",
-      "hash": "025AD12FB5D8982CF5CE5145F3F2A22EC8BF5445E2A02EEB6CEA0570A009F90E"
+      "hash": "1165EA41A38669E53DBF92A2832D01A2B83EA4B901423CE0CFB4B08C8F116987"
     },
     {
       "type": "image",
       "fileName": "tyt_olasilik_018.png",
       "path": "Resources/Images/tyt_olasilik_018.png",
-      "hash": "D1A682882FA4B484B5CBEA7EE6E0794987171EFF42280138CF2159440278797B"
+      "hash": "9651AA8673B5C1CAD17A3CB46437869EDAF7560AD964A505F0EB5B3E8C731523"
     },
     {
       "type": "image",
       "fileName": "tyt_olasilik_019.png",
       "path": "Resources/Images/tyt_olasilik_019.png",
-      "hash": "5C79213A3D1A54D09D5B9D28EE4F3C2D815038EC3C5B2C527D65E9C1491F2807"
+      "hash": "557DA4CB0A3EB0C8DDBC2EAC9BB4870E61AFE92345E68BB1C949EF4D47C243FF"
     },
     {
       "type": "image",
       "fileName": "tyt_olasilik_020.png",
       "path": "Resources/Images/tyt_olasilik_020.png",
-      "hash": "59458F92408E363563F169402D4803224168906BC8DA29A59920EB22468C0385"
+      "hash": "08FEE0EB471B3FAA3D351F92806B08E623B286B4AB6FCB27B66D3609D5AD442A"
     },
     {
       "type": "image",
       "fileName": "tyt_olasilik_021.png",
       "path": "Resources/Images/tyt_olasilik_021.png",
-      "hash": "557DA4CB0A3EB0C8DDBC2EAC9BB4870E61AFE92345E68BB1C949EF4D47C243FF"
+      "hash": "57F801F2062313F793BB12A3C1076C29C9AA10C6487617C62EDFCD64FE39CAE7"
     },
     {
       "type": "image",
