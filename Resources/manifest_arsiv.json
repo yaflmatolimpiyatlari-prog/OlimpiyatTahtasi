@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-29T04:22:49.8374227Z",
+  "updatedAt": "2026-12-08T11:39:35.7320892Z",
   "files": [
     {
       "type": "json",
@@ -47,7 +47,7 @@
       "type": "json",
       "fileName": "TYT_Matematik.json",
       "path": "Resources/Raw/TYT_Matematik.json",
-      "hash": "494F1DDD8CE89ADF16DD5A3A81874F14CAF79B1854E9A3C3A2F0C658B7432BC9"
+      "hash": "64F8A7DC70D8761F504D44C373D932106FD20EB29DA5CD278548A3E59DA43462"
     },
     {
       "type": "image",
@@ -4715,49 +4715,49 @@
       "type": "image",
       "fileName": "tyt_olasilik_014.png",
       "path": "Resources/Images/tyt_olasilik_014.png",
-      "hash": "015143D23B066FC5F0FA80F1766D5E41353D831D8B03E119CE90B17BE654D852"
+      "hash": "025AD12FB5D8982CF5CE5145F3F2A22EC8BF5445E2A02EEB6CEA0570A009F90E"
     },
     {
       "type": "image",
       "fileName": "tyt_olasilik_015.png",
       "path": "Resources/Images/tyt_olasilik_015.png",
-      "hash": "B80001520525CC0F045D2CD35F57FD66E18CCE0BB393CED4D96BE53BDF6E4D0D"
+      "hash": "D1A682882FA4B484B5CBEA7EE6E0794987171EFF42280138CF2159440278797B"
     },
     {
       "type": "image",
       "fileName": "tyt_olasilik_016.png",
       "path": "Resources/Images/tyt_olasilik_016.png",
-      "hash": "A0EB69C72F19A22385F162CC1DBDB14221BAD464DAA4348581094764C72FD95F"
+      "hash": "5C79213A3D1A54D09D5B9D28EE4F3C2D815038EC3C5B2C527D65E9C1491F2807"
     },
     {
       "type": "image",
       "fileName": "tyt_olasilik_017.png",
       "path": "Resources/Images/tyt_olasilik_017.png",
-      "hash": "1165EA41A38669E53DBF92A2832D01A2B83EA4B901423CE0CFB4B08C8F116987"
+      "hash": "B80001520525CC0F045D2CD35F57FD66E18CCE0BB393CED4D96BE53BDF6E4D0D"
     },
     {
       "type": "image",
       "fileName": "tyt_olasilik_018.png",
       "path": "Resources/Images/tyt_olasilik_018.png",
-      "hash": "9651AA8673B5C1CAD17A3CB46437869EDAF7560AD964A505F0EB5B3E8C731523"
+      "hash": "A0EB69C72F19A22385F162CC1DBDB14221BAD464DAA4348581094764C72FD95F"
     },
     {
       "type": "image",
       "fileName": "tyt_olasilik_019.png",
       "path": "Resources/Images/tyt_olasilik_019.png",
-      "hash": "557DA4CB0A3EB0C8DDBC2EAC9BB4870E61AFE92345E68BB1C949EF4D47C243FF"
+      "hash": "1165EA41A38669E53DBF92A2832D01A2B83EA4B901423CE0CFB4B08C8F116987"
     },
     {
       "type": "image",
       "fileName": "tyt_olasilik_020.png",
       "path": "Resources/Images/tyt_olasilik_020.png",
-      "hash": "08FEE0EB471B3FAA3D351F92806B08E623B286B4AB6FCB27B66D3609D5AD442A"
+      "hash": "59458F92408E363563F169402D4803224168906BC8DA29A59920EB22468C0385"
     },
     {
       "type": "image",
       "fileName": "tyt_olasilik_021.png",
       "path": "Resources/Images/tyt_olasilik_021.png",
-      "hash": "57F801F2062313F793BB12A3C1076C29C9AA10C6487617C62EDFCD64FE39CAE7"
+      "hash": "557DA4CB0A3EB0C8DDBC2EAC9BB4870E61AFE92345E68BB1C949EF4D47C243FF"
     },
     {
       "type": "image",
@@ -4877,223 +4877,265 @@
       "type": "image",
       "fileName": "tyt_olasilik_041.png",
       "path": "Resources/Images/tyt_olasilik_041.png",
-      "hash": "A1E7DE201C2A5760765A4234A859D22EEE827D42BAF6355339C6C90F76F6C499"
+      "hash": "C322DF0A300A99C7E15FA0E8EF7DC37F3AEF24AB1EF8C5F46376FC9609B1B769"
     },
     {
       "type": "image",
       "fileName": "tyt_olasilik_042.png",
       "path": "Resources/Images/tyt_olasilik_042.png",
-      "hash": "E5C8E2A7D4C751A10911DF7535B0E1368824A80DCAFC0E04FF7379468AD03C12"
+      "hash": "C85F5565676834C880072397B3C2752BC6D1047A51906BF19039F59B6EFF89A6"
     },
     {
       "type": "image",
       "fileName": "tyt_olasilik_043.png",
       "path": "Resources/Images/tyt_olasilik_043.png",
-      "hash": "9AFBE8CF6165A93A0ADF784734E1B238237F50DBA5B485CB3FC1169FDE3D0FF8"
+      "hash": "215CEA5B47042F670E7C36AB5015F6D6D80EF361EBDF28B122E0405D54544DF1"
     },
     {
       "type": "image",
       "fileName": "tyt_olasilik_044.png",
       "path": "Resources/Images/tyt_olasilik_044.png",
-      "hash": "7C537B27DED83C4D177C122A26667C705D50C0017712AC0696452FC8BDFBC419"
+      "hash": "7CB46F68A122B3EBA6D11AFFB472AF0573D431D871DF8D65B08C784AACE2727A"
     },
     {
       "type": "image",
       "fileName": "tyt_olasilik_045.png",
       "path": "Resources/Images/tyt_olasilik_045.png",
-      "hash": "048C1CC25D86F11A6FC1CF317A85E7F4B493CC13469E99039786FCAC9F692A75"
+      "hash": "11941A20020DB0E008165E542B48311774BB4EC24C4641DFDBD87F75ACB00EAB"
     },
     {
       "type": "image",
       "fileName": "tyt_olasilik_046.png",
       "path": "Resources/Images/tyt_olasilik_046.png",
-      "hash": "0C9F6F724CF60515F6C5C3C9EFE4A9E9A150B77CF7588A3581FC277AC3A04379"
+      "hash": "78846468DD89EE3772E9658595BE786F02C662586AB8A87AE591874C5008B97A"
     },
     {
       "type": "image",
       "fileName": "tyt_olasilik_047.png",
       "path": "Resources/Images/tyt_olasilik_047.png",
-      "hash": "3EE4E3A32621DD7AC9FB1F6E2E26CB4C9A65286209EF091747277C9279D23223"
+      "hash": "EC028ABB4E5A9AACBDA97A59E31CA8BB66107CE74408320FCD5C95296CF7907E"
     },
     {
       "type": "image",
       "fileName": "tyt_olasilik_048.png",
       "path": "Resources/Images/tyt_olasilik_048.png",
-      "hash": "08D8BDB40FE57144AF8B132FF8A15DC0B88EC0DC4F65594CED854619BBCB9070"
+      "hash": "A1E7DE201C2A5760765A4234A859D22EEE827D42BAF6355339C6C90F76F6C499"
     },
     {
       "type": "image",
       "fileName": "tyt_olasilik_049.png",
       "path": "Resources/Images/tyt_olasilik_049.png",
-      "hash": "2219BACB9B5E97AC506C742AEFACC1A5B6152DF18415BC577E414DEDF982D509"
+      "hash": "E5C8E2A7D4C751A10911DF7535B0E1368824A80DCAFC0E04FF7379468AD03C12"
     },
     {
       "type": "image",
       "fileName": "tyt_olasilik_050.png",
       "path": "Resources/Images/tyt_olasilik_050.png",
-      "hash": "0F49A3ABDC5A8944CE3E2721AE3C2C34450E3F1A2A49A40484928A802BE645B1"
+      "hash": "AFC072146D59FC8D54274DA96DF61DFBA173E4667DADA4F903E9DD9033FA9ABA"
     },
     {
       "type": "image",
       "fileName": "tyt_olasilik_051.png",
       "path": "Resources/Images/tyt_olasilik_051.png",
-      "hash": "A5BDAADED87924E0971049E3DA0EAE0FF49477A7DEF20466FE5B939985089874"
+      "hash": "A789E034044D2D10DF817ADF8C0840A08C5AFC02E5D78C0657331DEFBC1FB97E"
     },
     {
       "type": "image",
       "fileName": "tyt_olasilik_052.png",
       "path": "Resources/Images/tyt_olasilik_052.png",
-      "hash": "394B5F51C1B8D256E8842AAB5562FBDE8FC9A4521AE63576B30D154C3B32A2AE"
+      "hash": "1B1575C3BA48297325C2DB2BC2F1C77811127E253DCE97FBF9E58728B00F0B15"
     },
     {
       "type": "image",
       "fileName": "tyt_olasilik_053.png",
       "path": "Resources/Images/tyt_olasilik_053.png",
-      "hash": "8D2AC376C0316AAE61748BEAECC7E0F029C07BA8027DD9E81C33B1E11EB7FF02"
+      "hash": "36005B20D3E1E37FFE48889A2EB165EF6EC47F6F09F5D61E3D1CB33115674C13"
     },
     {
       "type": "image",
       "fileName": "tyt_olasilik_054.png",
       "path": "Resources/Images/tyt_olasilik_054.png",
-      "hash": "65C1294CA4D6982310AA0A92EB70F0F6AE169AA386342D6D3F03589F75F4AD21"
+      "hash": "0282742C4DF1EFA2EB9D39D1EFBACD267FBF9FA6411196C06C014369CF62023E"
     },
     {
       "type": "image",
       "fileName": "tyt_olasilik_055.png",
       "path": "Resources/Images/tyt_olasilik_055.png",
-      "hash": "31C568B6CB11926BF38E448B86C047F6705C1181DE4E874C004182689DBA8552"
+      "hash": "86D609F2ECC2CD81C16FE22D406D8B55C703752192D62B7A325215CA09D43DEC"
     },
     {
       "type": "image",
       "fileName": "tyt_olasilik_056.png",
       "path": "Resources/Images/tyt_olasilik_056.png",
-      "hash": "C282634CDC5ECE35B09842B21FA5472809E7A113248CAD7B952E5E52763B9B8D"
+      "hash": "49AEACC51A0D455C961D75746C4ECD471F7A59FF91CF4F32F6EB38335D094E76"
     },
     {
       "type": "image",
       "fileName": "tyt_olasilik_057.png",
       "path": "Resources/Images/tyt_olasilik_057.png",
-      "hash": "16FD47B8BF82F4CFBD171FEDBF452D494C272F2FF026B0D8231C5C4F43CC437D"
+      "hash": "9FDA61BCFDE19E4A7FF944FB2471B4049707A5141882C4EF2F1F7AE3E8CCFD72"
     },
     {
       "type": "image",
       "fileName": "tyt_olasilik_058.png",
       "path": "Resources/Images/tyt_olasilik_058.png",
-      "hash": "23262C25F04E0BC059504F70E5C03F008B0F3EC297A9738B67E9CB053C634489"
+      "hash": "A5BD14A931E53F4ED8336241BE5192F6DAC5AFF58835116B0C56425BE1BAB586"
     },
     {
       "type": "image",
       "fileName": "tyt_olasilik_059.png",
       "path": "Resources/Images/tyt_olasilik_059.png",
-      "hash": "C486FA252D04B9263216972129A0135F5032B44524678A5A33A0D42B7147B717"
+      "hash": "CFB6047511BCF49B38725698FB7120604A25BD5491325FF94DA58021FB7B5434"
     },
     {
       "type": "image",
       "fileName": "tyt_olasilik_060.png",
       "path": "Resources/Images/tyt_olasilik_060.png",
-      "hash": "B3197F3C3BBC652635F0586AD7187823394501C0D3F3FE44D77F8355F16F3B4F"
+      "hash": "66933841AB706F83C2F50D00DB77714106BC5A4FA429B26890FD6A550415E91B"
     },
     {
       "type": "image",
       "fileName": "tyt_olasilik_061.png",
       "path": "Resources/Images/tyt_olasilik_061.png",
-      "hash": "2735062BA9F6472A816E403C92397F3CABA30997F19C48FFFE31E7F407AD8D42"
+      "hash": "63DB5A5136697F884F3FE81B721F3BC9AD9046E8810AED895CACC2ED8B52FEF3"
     },
     {
       "type": "image",
       "fileName": "tyt_olasilik_062.png",
       "path": "Resources/Images/tyt_olasilik_062.png",
-      "hash": "F992A8AA7D664D1AAD270B298FC73BE39826CCAF53FBD5D1FD30EFEE19712E4E"
+      "hash": "FBF6EF053AB0957C20AB948AB13D4C26A1488E1518CDB152DD86BE1C75E0F179"
     },
     {
       "type": "image",
       "fileName": "tyt_olasilik_063.png",
       "path": "Resources/Images/tyt_olasilik_063.png",
-      "hash": "7141261C3FA6DBE0F2BF8EB16A1351723E24671DC27CCE372C829095C6DBE630"
+      "hash": "EDE9612D0CF2ED14399647D85BFDE627C3D2FA622D9777549DA1927FAB03F2BC"
     },
     {
       "type": "image",
       "fileName": "tyt_olasilik_064.png",
       "path": "Resources/Images/tyt_olasilik_064.png",
-      "hash": "DA728A79E2C51491A1066FCAD078C54D746F44507F8B59AF7E095B0F3BF18F64"
+      "hash": "7E1D7F44491A65B74F0F7B2B5F4B654C8D73FAA393FD85E5EB235172C48D6D48"
     },
     {
       "type": "image",
       "fileName": "tyt_olasilik_065.png",
       "path": "Resources/Images/tyt_olasilik_065.png",
-      "hash": "7371B5305F666817AA2DCA19AAC32114BD92C36561E4DCC517C60B5EA9E326DC"
+      "hash": "91EE87206110704A1A387DF1AEC21CD5C0F7B77C3EE53CDB05F11B67E41DE92F"
     },
     {
       "type": "image",
       "fileName": "tyt_olasilik_066.png",
       "path": "Resources/Images/tyt_olasilik_066.png",
-      "hash": "E32B6DF18CF27011C9F9C9D1CF9E68B73A8E60B425D19F52C662BF4A3B294264"
+      "hash": "4E1B73CAB6D7ED96E024404A95895860444E5A26D3DE712ED3B9B95FA7CFA548"
     },
     {
       "type": "image",
       "fileName": "tyt_olasilik_067.png",
       "path": "Resources/Images/tyt_olasilik_067.png",
-      "hash": "57A92529AA2C14773A3ADA10A7C857AC386792A28494AAECB155FB0532309402"
+      "hash": "AE9B7E8E286AB2F07DDD61A6BD4746C9BF50CEA3177823B489EC450FDB524321"
     },
     {
       "type": "image",
       "fileName": "tyt_olasilik_068.png",
       "path": "Resources/Images/tyt_olasilik_068.png",
-      "hash": "1135D9AB3794197704654592F2C8D91CE29A229B9EECFF51988B9218609F34CA"
+      "hash": "1B251F2EFA679D176A840FBD1B8CACF9510323C86CAEEB9DFEBF2DB99E1ECAD4"
     },
     {
       "type": "image",
       "fileName": "tyt_olasilik_069.png",
       "path": "Resources/Images/tyt_olasilik_069.png",
-      "hash": "B0B632F18B1BC08BFF7E0FF1A57B9AB0075EE24E5FC6C316A176F8633C561687"
+      "hash": "630407A3FB8A6A99EA578FD187586126259177D094BCF2EFC3FC1E3285E62CE6"
     },
     {
       "type": "image",
       "fileName": "tyt_olasilik_070.png",
       "path": "Resources/Images/tyt_olasilik_070.png",
-      "hash": "4EE573C88D8D33E33C315C0070EC86CBB422CC27BB6066FE4308C74C47A3760E"
+      "hash": "0CCD94964B4B4A139454570B53206C719A6909636655E13B30EF6B53599CFED8"
     },
     {
       "type": "image",
       "fileName": "tyt_olasilik_071.png",
       "path": "Resources/Images/tyt_olasilik_071.png",
-      "hash": "602AD7A193D84C4C6DA96846C536BAEBF7F342FBBC121F03B492B9239FB084C1"
+      "hash": "9D60A892C924BFFBE4553695D1B32190A0E2019B0CE18777B8210F1CB1A684E6"
     },
     {
       "type": "image",
       "fileName": "tyt_olasilik_072.png",
       "path": "Resources/Images/tyt_olasilik_072.png",
-      "hash": "8EAA5302C929B35F22EAE980E82279D669DE1E2B44F0619AA1F4A9335E8B4B06"
+      "hash": "1CF8A9617E0CECEC8AA2F778DE09FF2E92415B2E1EFEEEE1A4B537DEF68F8029"
     },
     {
       "type": "image",
       "fileName": "tyt_olasilik_073.png",
       "path": "Resources/Images/tyt_olasilik_073.png",
-      "hash": "4154F0EE84F24BBABB15205D300E550D565D3267C6078CC428000BCF35C43A2E"
+      "hash": "4073458526C2AF3FA46B18C0AB2E172E899448C544D4CC0BC800352E6549381D"
     },
     {
       "type": "image",
       "fileName": "tyt_olasilik_074.png",
       "path": "Resources/Images/tyt_olasilik_074.png",
-      "hash": "C0C6C79177E1558859E4EAA79BF5DB9BF7F8D213B2AFFD0D82798DF11CAA48BB"
+      "hash": "83CDB07400072D0F3CB65B9051BAC1F67478A77377EE2495C23C9DB4FD25396E"
     },
     {
       "type": "image",
       "fileName": "tyt_olasilik_075.png",
       "path": "Resources/Images/tyt_olasilik_075.png",
-      "hash": "D2D66535F5E20F03808452573ABE52D54E03C2538B440D6C63DBA6814D3F1355"
+      "hash": "CA798EF39FB210B07DAF515151555C637ADC4642D626799FF850CD77EBD57C9C"
     },
     {
       "type": "image",
       "fileName": "tyt_olasilik_076.png",
       "path": "Resources/Images/tyt_olasilik_076.png",
-      "hash": "9C011B85BD6203A69818D13591842DFF68575EA4C9B92FF002F8FEBF164CB321"
+      "hash": "B0B632F18B1BC08BFF7E0FF1A57B9AB0075EE24E5FC6C316A176F8633C561687"
     },
     {
       "type": "image",
       "fileName": "tyt_olasilik_077.png",
       "path": "Resources/Images/tyt_olasilik_077.png",
-      "hash": "7E51435BE7DCCADDB346EB0E8EF73CEBC333139B2572A5CDDC3F0A44791AF0D4"
+      "hash": "4EE573C88D8D33E33C315C0070EC86CBB422CC27BB6066FE4308C74C47A3760E"
+    },
+    {
+      "type": "image",
+      "fileName": "tyt_olasilik_078.png",
+      "path": "Resources/Images/tyt_olasilik_078.png",
+      "hash": "602AD7A193D84C4C6DA96846C536BAEBF7F342FBBC121F03B492B9239FB084C1"
+    },
+    {
+      "type": "image",
+      "fileName": "tyt_olasilik_079.png",
+      "path": "Resources/Images/tyt_olasilik_079.png",
+      "hash": "8EAA5302C929B35F22EAE980E82279D669DE1E2B44F0619AA1F4A9335E8B4B06"
+    },
+    {
+      "type": "image",
+      "fileName": "tyt_olasilik_080.png",
+      "path": "Resources/Images/tyt_olasilik_080.png",
+      "hash": "0967AA53E8A1988214563D1034967AAB3F7046FF00533E2967B7D86D84EAADB1"
+    },
+    {
+      "type": "image",
+      "fileName": "tyt_olasilik_081.png",
+      "path": "Resources/Images/tyt_olasilik_081.png",
+      "hash": "0FCFEAC054A74052CBF5A1A0DC617D34793290B59219F4176278FFD3561C4829"
+    },
+    {
+      "type": "image",
+      "fileName": "tyt_olasilik_082.png",
+      "path": "Resources/Images/tyt_olasilik_082.png",
+      "hash": "1F100E2EB9C18E0C649CC2C4391E06A9A6A352740648721433DAB24C6B4FF8C0"
+    },
+    {
+      "type": "image",
+      "fileName": "tyt_olasilik_083.png",
+      "path": "Resources/Images/tyt_olasilik_083.png",
+      "hash": "34EBAB8737895FA6BB1551E0737A0B5C24FD7550264CE19C27BB80E613E7AF79"
+    },
+    {
+      "type": "image",
+      "fileName": "tyt_olasilik_084.png",
+      "path": "Resources/Images/tyt_olasilik_084.png",
+      "hash": "2EDB34AA38B4036928038CC4743A9BBE80D7110790CCFA7CA549AA235C436B18"
     }
   ]
 }
