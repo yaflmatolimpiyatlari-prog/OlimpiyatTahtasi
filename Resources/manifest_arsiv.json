@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T11:39:35.7320892Z",
+  "updatedAt": "2026-12-10T22:36:26.4287495Z",
   "files": [
     {
       "type": "json",
@@ -17,7 +17,7 @@
       "type": "json",
       "fileName": "AYT_Matematik.json",
       "path": "Resources/Raw/AYT_Matematik.json",
-      "hash": "6654C6095099B074ADA2BA1469195DC7FDE4AE3390352A206804B5109C1FE9DF"
+      "hash": "7ACE4A6058BBBB088DA5E3830591E415DC814E94483A62404958B7722EFE308E"
     },
     {
       "type": "json",
@@ -690,6 +690,234 @@
       "fileName": "ayt_karmasik_sayilar_032.png",
       "path": "Resources/Images/ayt_karmasik_sayilar_032.png",
       "hash": "FBCAC3FADAE8911102F4775552C849AA63D8A7FEFD7D474263F735BBE898C06A"
+    },
+    {
+      "type": "image",
+      "fileName": "ayt_parabol_i_001.png",
+      "path": "Resources/Images/ayt_parabol_i_001.png",
+      "hash": "385D3C3FB354097DFA25BE255B7F8BF332AC45236DE05A581956511441EA54C6"
+    },
+    {
+      "type": "image",
+      "fileName": "ayt_parabol_i_002.png",
+      "path": "Resources/Images/ayt_parabol_i_002.png",
+      "hash": "2AA60FF79F8FB0D8C21F9FE1315C47958E443B1E5444EB78C0D668234514E2B2"
+    },
+    {
+      "type": "image",
+      "fileName": "ayt_parabol_i_003.png",
+      "path": "Resources/Images/ayt_parabol_i_003.png",
+      "hash": "47BFF941CDB3357E87ACFC8EA936489423F75CD8768644E9C4443D96D7427403"
+    },
+    {
+      "type": "image",
+      "fileName": "ayt_parabol_i_004.png",
+      "path": "Resources/Images/ayt_parabol_i_004.png",
+      "hash": "CA3C6AD3CD81514B141509ACC80B3CF531B3E2164CA359F2A253C5748F99801A"
+    },
+    {
+      "type": "image",
+      "fileName": "ayt_parabol_i_005.png",
+      "path": "Resources/Images/ayt_parabol_i_005.png",
+      "hash": "A05528FBCF9449C73B44F2A96C2D022ECE5BA83023829E1C1A9087E39D6BF982"
+    },
+    {
+      "type": "image",
+      "fileName": "ayt_parabol_i_006.png",
+      "path": "Resources/Images/ayt_parabol_i_006.png",
+      "hash": "50BD88DBB5B3C4499DB6FB95304A16CD2360815E2887335C700853289C0C38F8"
+    },
+    {
+      "type": "image",
+      "fileName": "ayt_parabol_i_007.png",
+      "path": "Resources/Images/ayt_parabol_i_007.png",
+      "hash": "5F0A55FAEDD6B68DEA30351BDA61783ADAF0F917240B8C750663796FC599A94C"
+    },
+    {
+      "type": "image",
+      "fileName": "ayt_parabol_i_008.png",
+      "path": "Resources/Images/ayt_parabol_i_008.png",
+      "hash": "AFA99B47A3A8C1B264E445F6C54D12345ECEA6B3A7D1328A0F5D230999A5C030"
+    },
+    {
+      "type": "image",
+      "fileName": "ayt_parabol_i_009.png",
+      "path": "Resources/Images/ayt_parabol_i_009.png",
+      "hash": "2EA1EC17CD00B5C1C2F003F71FFB54544DB9A2725A2297FC19A81BA62E8FD11B"
+    },
+    {
+      "type": "image",
+      "fileName": "ayt_parabol_i_010.png",
+      "path": "Resources/Images/ayt_parabol_i_010.png",
+      "hash": "162D006E8FFA06216D1D5B542DC4CF9B100C5EBF39D2AC4F59C726198862664A"
+    },
+    {
+      "type": "image",
+      "fileName": "ayt_parabol_i_011.png",
+      "path": "Resources/Images/ayt_parabol_i_011.png",
+      "hash": "CB6EFDA5141609A7A30D048F73D94FA53DF3778350C4B477AB1C0C19C281A03D"
+    },
+    {
+      "type": "image",
+      "fileName": "ayt_parabol_i_012.png",
+      "path": "Resources/Images/ayt_parabol_i_012.png",
+      "hash": "E265097CF853702FFA3EFAB425BDA49EF0BD5B0E8D477709CA6816BA271F91BD"
+    },
+    {
+      "type": "image",
+      "fileName": "ayt_parabol_i_013.png",
+      "path": "Resources/Images/ayt_parabol_i_013.png",
+      "hash": "F7D60986AD8803058AB7A9C427225B5F9F86D1E776F30F49FD1F1EC588B52660"
+    },
+    {
+      "type": "image",
+      "fileName": "ayt_parabol_i_014.png",
+      "path": "Resources/Images/ayt_parabol_i_014.png",
+      "hash": "FFDDFEB6A84D2E331F76A8AB2EA115EB7139A78D499BC5BA2C3CEB0BCCDAC88E"
+    },
+    {
+      "type": "image",
+      "fileName": "ayt_parabol_i_015.png",
+      "path": "Resources/Images/ayt_parabol_i_015.png",
+      "hash": "C1C226DE502C0DC64388CBFE46137EEBE539CF84C2F42B487EF2CA0D190DBC19"
+    },
+    {
+      "type": "image",
+      "fileName": "ayt_parabol_i_016.png",
+      "path": "Resources/Images/ayt_parabol_i_016.png",
+      "hash": "5EA0EA1445289A744B2CBD5A38649DCA5F0DD4342E05A85439C11019D6C0BBE0"
+    },
+    {
+      "type": "image",
+      "fileName": "ayt_parabol_i_017.png",
+      "path": "Resources/Images/ayt_parabol_i_017.png",
+      "hash": "9BB4E75955803D3AD8A7FCA9E50D3848FD01F6C2AC00C9429793B29850516C76"
+    },
+    {
+      "type": "image",
+      "fileName": "ayt_parabol_i_018.png",
+      "path": "Resources/Images/ayt_parabol_i_018.png",
+      "hash": "790B7682258E2B6C8EA161DA5092A1DBA04B6DA21513D461B2E5FD04F10C3A28"
+    },
+    {
+      "type": "image",
+      "fileName": "ayt_parabol_i_019.png",
+      "path": "Resources/Images/ayt_parabol_i_019.png",
+      "hash": "4C3219E248203E30E2F754DD74A136EC74F97F9888870AACA568D5DF2AE3DBDF"
+    },
+    {
+      "type": "image",
+      "fileName": "ayt_parabol_i_020.png",
+      "path": "Resources/Images/ayt_parabol_i_020.png",
+      "hash": "F8DEF8EF7F3223AD0BC1F11409A973902A953770A0540B233FB80E699B29ACAA"
+    },
+    {
+      "type": "image",
+      "fileName": "ayt_parabol_i_021.png",
+      "path": "Resources/Images/ayt_parabol_i_021.png",
+      "hash": "BCF828ACB019FF8CF53D096F3D2F0B8D47C076F92AF3DF301994864366C8AEB6"
+    },
+    {
+      "type": "image",
+      "fileName": "ayt_parabol_i_022.png",
+      "path": "Resources/Images/ayt_parabol_i_022.png",
+      "hash": "FF21596FA9AA00AE6D9AD487AF82E21DF1F150FA36CEE09CCF66C50585F61B8A"
+    },
+    {
+      "type": "image",
+      "fileName": "ayt_parabol_i_023.png",
+      "path": "Resources/Images/ayt_parabol_i_023.png",
+      "hash": "ADC9896CE883820206086C6FAAD4F2C128E10C29F0C383F05EB406066BB82B4C"
+    },
+    {
+      "type": "image",
+      "fileName": "ayt_parabol_i_024.png",
+      "path": "Resources/Images/ayt_parabol_i_024.png",
+      "hash": "3FDFB108599BB8A28D63AAB93C81EB6DED08C84181257A2E9EDD8DD3998A973A"
+    },
+    {
+      "type": "image",
+      "fileName": "ayt_parabol_i_025.png",
+      "path": "Resources/Images/ayt_parabol_i_025.png",
+      "hash": "2C9D6C5C1D5BF6B3631DC5A36EE0A717CE8E4E54BEB395B1236A8A2990D05B80"
+    },
+    {
+      "type": "image",
+      "fileName": "ayt_parabol_i_026.png",
+      "path": "Resources/Images/ayt_parabol_i_026.png",
+      "hash": "CB00362D37DE756BE453348B5E78DEF8D3D792A58110153BE6C8B28D5BE6EAA6"
+    },
+    {
+      "type": "image",
+      "fileName": "ayt_parabol_i_027.png",
+      "path": "Resources/Images/ayt_parabol_i_027.png",
+      "hash": "1DD86A266A581ACEDBE569B35439C722C6C43DA77989123CBA2BC412E241216E"
+    },
+    {
+      "type": "image",
+      "fileName": "ayt_parabol_i_028.png",
+      "path": "Resources/Images/ayt_parabol_i_028.png",
+      "hash": "23C53F9861BF80693A8B82A63590992D51ACE2B7AB4867467C6B88F79EDF8B95"
+    },
+    {
+      "type": "image",
+      "fileName": "ayt_parabol_i_029.png",
+      "path": "Resources/Images/ayt_parabol_i_029.png",
+      "hash": "1EDDD4DEF6F4ACB71E2486D2E353579F30286F0F1C96BE4C556898B82584B973"
+    },
+    {
+      "type": "image",
+      "fileName": "ayt_parabol_i_030.png",
+      "path": "Resources/Images/ayt_parabol_i_030.png",
+      "hash": "19DDB0B1168323841F803B923A63DA2E0B5AF7B9E51561AFF15EF6FE5748301A"
+    },
+    {
+      "type": "image",
+      "fileName": "ayt_parabol_i_031.png",
+      "path": "Resources/Images/ayt_parabol_i_031.png",
+      "hash": "86E9831ABE1771F846E9E10F110260CBEDF559A2A92466BD53CA2105057AE576"
+    },
+    {
+      "type": "image",
+      "fileName": "ayt_parabol_i_032.png",
+      "path": "Resources/Images/ayt_parabol_i_032.png",
+      "hash": "546CECB1FBEACDF1155071069BD03914078DD2F924918A142B3BF00CFC440146"
+    },
+    {
+      "type": "image",
+      "fileName": "ayt_parabol_i_033.png",
+      "path": "Resources/Images/ayt_parabol_i_033.png",
+      "hash": "8189D163566974405F8A59E32137ECB1767776E5B66ECC935607EFE1508B7F06"
+    },
+    {
+      "type": "image",
+      "fileName": "ayt_parabol_i_034.png",
+      "path": "Resources/Images/ayt_parabol_i_034.png",
+      "hash": "F4BF2D6DA93C25FC123AFC142F409BD512C5BCC10C8A3822336AAC7ECCA373E5"
+    },
+    {
+      "type": "image",
+      "fileName": "ayt_parabol_i_035.png",
+      "path": "Resources/Images/ayt_parabol_i_035.png",
+      "hash": "1B14B13E2A1C582B6176BC3031D651A9520879BC9884E69EF3039D3C2701673E"
+    },
+    {
+      "type": "image",
+      "fileName": "ayt_parabol_i_036.png",
+      "path": "Resources/Images/ayt_parabol_i_036.png",
+      "hash": "63CCEC4EC981F3129CCF0FAE841C1C54E99BE553F3F290B79274AE8082084C6C"
+    },
+    {
+      "type": "image",
+      "fileName": "ayt_parabol_i_037.png",
+      "path": "Resources/Images/ayt_parabol_i_037.png",
+      "hash": "378523A4FD0C83A4895D0FFDC2BBA1282BDB9043FB4B80860A194D175D10FA8B"
+    },
+    {
+      "type": "image",
+      "fileName": "ayt_parabol_i_038.png",
+      "path": "Resources/Images/ayt_parabol_i_038.png",
+      "hash": "0C86BA15AA31BB41CF46C1A878170753FFBAAC2A19E2B6D71A718B85798A86D3"
     },
     {
       "type": "image",
