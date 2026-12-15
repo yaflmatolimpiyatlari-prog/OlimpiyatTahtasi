@@ -861,7 +861,7 @@
     }
 
     const canvas = document.getElementById('draw-canvas');
-    const ctx = canvas.getContext('2d');
+    const ctx = canvas.getContext('2d', { desynchronized: true });
 
     let strokes = [];
     let currentStroke = null;
@@ -947,6 +947,36 @@
       };
     }
 
+    function drawDot(pt) {
+      ctx.save();
+      ctx.lineCap = 'round';
+      ctx.lineJoin = 'round';
+
+      if (currentTool === 'eraser') {
+        ctx.globalCompositeOperation = 'destination-out';
+        ctx.strokeStyle = 'rgba(0,0,0,1)';
+        ctx.lineWidth = currentWidth;
+      } else if (currentTool === 'highlighter') {
+        ctx.globalCompositeOperation = 'source-over';
+        ctx.globalAlpha = 0.35;
+        ctx.strokeStyle = currentColor;
+        ctx.lineWidth = currentWidth;
+      } else {
+        ctx.globalCompositeOperation = 'source-over';
+        ctx.globalAlpha = 1.0;
+        ctx.strokeStyle = currentColor;
+        ctx.lineWidth = currentWidth;
+      }
+
+      ctx.beginPath();
+      ctx.arc(pt.x, pt.y, Math.max(currentWidth / 2, 1), 0, Math.PI * 2);
+      ctx.fill();
+      ctx.restore();
+    }
+
+    // iPad Pro / Apple Pencil düşük gecikme için pointerrawupdate kullan, desteklenmiyorsa pointermove'ye düş
+    const pointerMoveEventName = 'onpointerrawupdate' in canvas ? 'pointerrawupdate' : 'pointermove';
+
     canvas.addEventListener('pointerdown', (e) => {
       if (applePencilOnly && e.pointerType === 'touch') return;
 
@@ -959,18 +989,50 @@
         width: currentWidth,
         points: [pt]
       };
+
+      // Tek tıklamada anlık bir nokta bırak
+      drawDot(pt);
     });
 
-    canvas.addEventListener('pointermove', (e) => {
+    canvas.addEventListener(pointerMoveEventName, (e) => {
       if (!isDrawing || !currentStroke) return;
       if (applePencilOnly && e.pointerType === 'touch') return;
 
       const events = e.getCoalescedEvents ? e.getCoalescedEvents() : [e];
-      for (const ev of events) {
-        currentStroke.points.push(getPoint(ev));
+
+      ctx.save();
+      ctx.lineCap = 'round';
+      ctx.lineJoin = 'round';
+
+      if (currentTool === 'eraser') {
+        ctx.globalCompositeOperation = 'destination-out';
+        ctx.strokeStyle = 'rgba(0,0,0,1)';
+        ctx.lineWidth = currentWidth;
+      } else if (currentTool === 'highlighter') {
+        ctx.globalCompositeOperation = 'source-over';
+        ctx.globalAlpha = 0.35;
+        ctx.strokeStyle = currentColor;
+        ctx.lineWidth = currentWidth;
+      } else {
+        ctx.globalCompositeOperation = 'source-over';
+        ctx.globalAlpha = 1.0;
+        ctx.strokeStyle = currentColor;
+        ctx.lineWidth = currentWidth;
       }
-      redrawAll();
-      drawSingleStroke(currentStroke);
+
+      // Artımlı çizim: son noktadan devam et, tüm tuvali yeniden çizme
+      ctx.beginPath();
+      const lastPt = currentStroke.points[currentStroke.points.length - 1];
+      ctx.moveTo(lastPt.x, lastPt.y);
+
+      for (const ev of events) {
+        const pt = getPoint(ev);
+        currentStroke.points.push(pt);
+        ctx.lineTo(pt.x, pt.y);
+      }
+
+      ctx.stroke();
+      ctx.restore();
     });
 
     function finishStroke(e) {
@@ -985,6 +1047,15 @@
 
     canvas.addEventListener('pointerup', finishStroke);
     canvas.addEventListener('pointercancel', finishStroke);
+
+    // iPad Safari 300ms dokunma gecikmesini ve bekleme kaydırmayı engelle
+    canvas.addEventListener('touchstart', (e) => {
+      e.preventDefault();
+    }, { passive: false });
+
+    canvas.addEventListener('touchmove', (e) => {
+      e.preventDefault();
+    }, { passive: false });
 
     function drawSingleStroke(s) {
       if (!s || s.points.length === 0) return;
