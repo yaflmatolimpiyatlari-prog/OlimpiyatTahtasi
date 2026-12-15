@@ -11,6 +11,8 @@
   <link rel="manifest" href="manifest.json" />
   <link rel="apple-touch-icon" href="icon-192.png" />
   <script src="https://cdnjs.cloudflare.com/ajax/libs/jszip/3.10.1/jszip.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js"></script>
   <style>
     :root {
       --bg-board: #f8fafc;
@@ -436,6 +438,7 @@
 
       <button class="sync-btn" onclick="syncFromCloud(true)">☁️ Buluttan Güncelle</button>
       <button class="import-btn" onclick="triggerFileSelect()">📦 Manuel ZIP Yükle</button>
+      <button class="import-btn" onclick="exportToPDF()" style="background:#7c3aed;">📄 PDF Olarak İndir</button>
       <input type="file" id="universalFileInput" multiple accept=".zip,.json,.png,.jpg,.jpeg,.webp,application/zip,application/x-zip-compressed" style="display:none" onchange="handleFilesSelected(this.files)" />
 
       <div class="field-group">
@@ -536,6 +539,7 @@
     let filteredQuestions = [];
     let currentIndex = -1;
     let activeObjectUrl = null;
+drawingsByQuestion = {};
 
     const CATEGORY_ORDER = ['TYT', 'AYT', '9. Sınıf', '10. Sınıf', '11. Sınıf', '12. Sınıf', 'Olimpiyat'];
 
@@ -798,7 +802,12 @@
     }
 
     async function displayCurrentQuestion() {
-      clearCanvas();
+      // Restore drawings from memory for this question index
+      if (currentIndex in drawingsByQuestion && drawingsByQuestion[currentIndex].length > 0) {
+        strokes = [...drawingsByQuestion[currentIndex]];
+      } else {
+        strokes = [];
+      }
       renderPalette();
 
       const txtEl = document.getElementById('question-text');
@@ -1040,6 +1049,10 @@
       isDrawing = false;
       if (currentStroke && currentStroke.points.length > 0) {
         strokes.push(currentStroke);
+        // Save to drawingsByQuestion for current question
+        if (currentIndex >= 0) {
+          drawingsByQuestion[currentIndex] = [...strokes];
+        }
       }
       currentStroke = null;
       redrawAll();
@@ -1111,14 +1124,104 @@
     function undoStroke() {
       if (strokes.length > 0) {
         strokes.pop();
+        // Update drawingsByQuestion for current question
+        if (currentIndex >= 0) {
+          drawingsByQuestion[currentIndex] = [...strokes];
+        }
         redrawAll();
       }
     }
 
     function clearCanvas() {
+      if (currentIndex >= 0) {
+        drawingsByQuestion[currentIndex] = [];
+      }
       strokes = [];
       currentStroke = null;
       redrawAll();
+    }
+
+    async function exportToPDF() {
+      if (!filteredQuestions || filteredQuestions.length === 0) {
+        setStatus('⚠️ PDF için soru yok');
+        return;
+      }
+
+      setStatus('📄 PDF hazırlanıyor...');
+
+      // Backup original state
+      const originalIndex = currentIndex;
+      const originalStrokes = [...strokes];
+
+      const { jsPDF } = window.jspdf;
+      const pdf = new jsPDF('p', 'mm', 'a4');
+      const imgAspect = document.getElementById('board-container').getBoundingClientRect();
+      const pageWidth = 210; // A4 width in mm
+      const pageHeight = 297; // A4 height in mm
+      const margin = 10;
+
+      for (let i = 0; i < filteredQuestions.length; i++) {
+        currentIndex = i;
+        if (drawingsByQuestion[i] && drawingsByQuestion[i].length > 0) {
+          strokes = [...drawingsByQuestion[i]];
+        } else {
+          strokes = [];
+        }
+        redrawAll();
+
+        // Display the question (text/image) by re-running the display logic pieces
+        const txtEl = document.getElementById('question-text');
+        const imgEl = document.getElementById('question-image');
+        const q = filteredQuestions[i];
+
+        if (activeObjectUrl) {
+          URL.revokeObjectURL(activeObjectUrl);
+          activeObjectUrl = null;
+        }
+
+        txtEl.textContent = q.text || '';
+        txtEl.style.display = q.text ? 'block' : 'none';
+
+        if (q.imageName) {
+          const blob = await getImageBlob(q.imageName);
+          if (blob) {
+            activeObjectUrl = URL.createObjectURL(blob);
+            imgEl.src = activeObjectUrl;
+            imgEl.style.display = 'block';
+          } else {
+            imgEl.style.display = 'none';
+          }
+        } else {
+          imgEl.style.display = 'none';
+        }
+
+        // Small delay to allow DOM/image to render before capture
+        await new Promise(r => setTimeout(r, 50));
+
+        const canvasEl = await html2canvas(document.getElementById('board-container'), {
+          backgroundColor: '#ffffff',
+          scale: 2,
+          logging: false,
+          useCORS: true
+        });
+
+        const imgData = canvasEl.toDataURL('image/png');
+        const imgWidth = pageWidth - 2 * margin;
+        const imgHeight = canvasEl.height * imgWidth / canvasEl.width;
+
+        if (i > 0) {
+          pdf.addPage();
+        }
+        pdf.addImage(imgData, 'PNG', margin, margin, imgWidth, imgHeight);
+      }
+
+      // Restore original state
+      currentIndex = originalIndex;
+      strokes = originalStrokes;
+      displayCurrentQuestion();
+
+      pdf.save('Olimpiyat_Tahtasi_Cozumler.pdf');
+      setStatus('✅ PDF indirildi');
     }
 
     async function syncFromCloud(manual = false) {
