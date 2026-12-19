@@ -1316,16 +1316,27 @@ drawingsByQuestion = {};
     }
 
     async function syncFromCloud(manual = false) {
+      // file:// protokolünden açılıyorsa tarayıcı fetch isteklerini engelleyebilir (CORS / dosya erişimi)
+      if (location.protocol === 'file:') {
+        const fileMsg = '❌ Bu sayfa file:// protokolünden açıldığı için bulut (fetch) istekleri tarayıcı tarafından engellenebilir. Lütfen sayfayı bir yerel sunucu üzerinden açın (ör. http://localhost / VS Code Live Server).';
+        setStatus('❌ Bulut güncellemesi file:// protokolünde engelleniyor');
+        alert(fileMsg);
+        console.warn(fileMsg);
+        if (manual) setStatus('⚠️ Buluttan güncelleme başarısız oldu (file:// protokolü)');
+        return false;
+      }
+
       try {
-        setStatus('☁️ Bulut kontrol ediliyor...');
+        setStatus('☁️ Buluta bağlanılıyor...');
         const res = await fetch('./Resources/manifest_arsiv.json?t=' + Date.now(), { cache: 'no-store' });
         if (!res.ok) {
-          if (manual) setStatus('⚠️ Bulutta henüz arşiv bulunamadı');
-          return false;
+          throw new Error('Manifest sunucu yanıtı başarısız: HTTP ' + res.status + ' ' + res.statusText);
         }
 
         const manifest = await res.json();
-        if (!manifest || !Array.isArray(manifest.files)) return false;
+        if (!manifest || !Array.isArray(manifest.files)) {
+          throw new Error('Geçersiz manifest formatı (files dizisi bulunamadı)');
+        }
 
         const savedHashes = JSON.parse(localStorage.getItem('tahta_cloud_hashes') || '{}');
         let yeniSayisi = 0;
@@ -1335,7 +1346,9 @@ drawingsByQuestion = {};
 
           setStatus(`☁️ İndiriliyor: ${f.fileName}...`);
           const fileRes = await fetch('./' + f.path + '?t=' + Date.now(), { cache: 'no-store' });
-          if (!fileRes.ok) continue;
+          if (!fileRes.ok) {
+            throw new Error(`Dosya indirilemedi: ${f.fileName} (HTTP ${fileRes.status} ${fileRes.statusText})`);
+          }
 
           if (f.type === 'json') {
             const text = await fileRes.text();
@@ -1350,16 +1363,20 @@ drawingsByQuestion = {};
         }
 
         localStorage.setItem('tahta_cloud_hashes', JSON.stringify(savedHashes));
+
         if (yeniSayisi > 0) {
           await loadFromOfflineDB();
-          setStatus(`☁️ ${yeniSayisi} yeni dosya indirildi (Çevrimdışı hazır)`);
+          setStatus('✅ Buluttan ' + yeniSayisi + ' yeni soru güncellendi.');
         } else {
-          setStatus('✅ Arşiv güncel (Çevrimdışı hazır)');
+          setStatus('✅ Buluttan 0 yeni soru güncellendi (Zaten güncel)');
         }
         return true;
-      } catch (e) {
-        console.log('Çevrimdışı modda çalışıyor:', e);
-        if (manual) setStatus('⚠️ İnternet bağlantısı yok (Çevrimdışı mod)');
+      } catch (err) {
+        console.error('Bulut senkronizasyon hatası:', err);
+        const hataMesaji = '❌ Hata: ' + err.message;
+        setStatus(hataMesaji);
+        alert(hataMesaji);
+        if (manual) setStatus('⚠️ Buluttan güncelleme başarısız oldu');
         return false;
       }
     }
