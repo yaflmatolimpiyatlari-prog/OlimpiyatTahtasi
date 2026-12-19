@@ -1147,6 +1147,212 @@
         "text": "",
         "image_name": "ayt_parabol_i_038.png"
       }
+    ],
+    "PARABOL_II": [
+      {
+        "id": 1,
+        "type": "image",
+        "text": "",
+        "image_name": "ayt_parabol_ii_001.png"
+      },
+      {
+        "id": 2,
+        "type": "image",
+        "text": "",
+        "image_name": "ayt_parabol_ii_002.png"
+      },
+      {
+        "id": 3,
+        "type": "image",
+        "text": "",
+        "image_name": "ayt_parabol_ii_003.png"
+      },
+      {
+        "id": 4,
+        "type": "image",
+        "text": "",
+        "image_name": "ayt_parabol_ii_004.png"
+      },
+      {
+        "id": 5,
+        "type": "image",
+        "text": "",
+        "image_name": "ayt_parabol_ii_005.png"
+      },
+      {
+        "id": 6,
+        "type": "image",
+        "text": "",
+        "image_name": "ayt_parabol_ii_006.png"
+      },
+      {
+        "id": 7,
+        "type": "image",
+        "text": "",
+        "image_name": "ayt_parabol_ii_007.png"
+      },
+      {
+        "id": 8,
+        "type": "image",
+        "text": "",
+        "image_name": "ayt_parabol_ii_008.png"
+      },
+      {
+        "id": 9,
+        "type": "image",
+        "text": "",
+        "image_name": "ayt_parabol_ii_009.png"
+      },
+      {
+        "id": 10,
+        "type": "image",
+        "text": "",
+        "image_name": "ayt_parabol_ii_010.png"
+      },
+      {
+        "id": 11,
+        "type": "image",
+        "text": "",
+        "image_name": "ayt_parabol_ii_011.png"
+      },
+      {
+        "id": 12,
+        "type": "image",
+        "text": "",
+        "image_name": "ayt_parabol_ii_012.png"
+      },
+      {
+        "id": 13,
+        "type": "image",
+        "text": "",
+        "image_name": "ayt_parabol_ii_013.png"
+      },
+      {
+        "id": 14,
+        "type": "image",
+        "text": "",
+        "image_name": "ayt_parabol_ii_014.png"
+      },
+      {
+        "id": 15,
+        "type": "image",
+        "text": "",
+        "image_name": "ayt_parabol_ii_015.png"
+      },
+      {
+        "id": 16,
+        "type": "image",
+        "text": "",
+        "image_name": "ayt_parabol_ii_016.png"
+      },
+      {
+        "id": 17,
+        "type": "image",
+        "text": "",
+        "image_name": "ayt_parabol_ii_017.png"
+      },
+      {
+        "id": 18,
+        "type": "image",
+        "text": "",
+        "image_name": "ayt_parabol_ii_018.png"
+      },
+      {
+        "id": 19,
+        "type": "image",
+        "text": "",
+        "image_name": "ayt_parabol_ii_019.png"
+      },
+      {
+        "id": 20,
+        "type": "image",
+        "text": "",
+        "image_name": "ayt_parabol_ii_020.png"
+      },
+      {
+        "id": 21,
+        "type": "image",
+        "text": "",
+        "image_name": "ayt_parabol_ii_021.png"
+      },
+      {
+        "id": 22,
+        "type": "image",
+        "text": "",
+        "image_name": "ayt_parabol_ii_022.png"
+      },
+      {
+        "id": 23,
+        "type": "image",
+        "text": "",
+        "image_name": "ayt_parabol_ii_023.png"
+      },
+      {
+        "id": 24,
+        "type": "image",
+        "text": "",
+        "image_name": "ayt_parabol_ii_024.png"
+      },
+      {
+        "id": 25,
+        "type": "image",
+        "text": "",
+        "image_name": "ayt_parabol_ii_025.png"
+      },
+      {
+        "id": 26,
+        "type": "image",
+        "text": "",
+        "image_name": "ayt_parabol_ii_026.png"
+      },
+      {
+        "id": 27,
+        "type": "image",
+        "text": "",
+        "image_name": "ayt_parabol_ii_027.png"
+      },
+      {
+        "id": 28,
+        "type": "image",
+        "text": "",
+        "image_name": "ayt_parabol_ii_028.png"
+      },
+      {
+        "id": 29,
+        "type": "image",
+        "text": "",
+        "image_name": "ayt_parabol_ii_029.png"
+      },
+      {
+        "id": 30,
+        "type": "image",
+        "text": "",
+        "image_name": "ayt_parabol_ii_030.png"
+      },
+      {
+        "id": 31,
+        "type": "image",
+        "text": "",
+        "image_name": "ayt_parabol_ii_031.png"
+      },
+      {
+        "id": 32,
+        "type": "image",
+        "text": "",
+        "image_name": "ayt_parabol_ii_032.png"
+      },
+      {
+        "id": 33,
+        "type": "image",
+        "text": "",
+        "image_name": "ayt_parabol_ii_033.png"
+      },
+      {
+        "id": 34,
+        "type": "image",
+        "text": "",
+        "image_name": "ayt_parabol_ii_034.png"
+      }
     ]
   }
 }
