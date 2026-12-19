@@ -543,6 +543,55 @@ drawingsByQuestion = {};
 
     const CATEGORY_ORDER = ['TYT', 'AYT', '9. Sınıf', '10. Sınıf', '11. Sınıf', '12. Sınıf', 'Olimpiyat'];
 
+    const DRAWINGS_STORAGE_KEY = 'olimpiyat_tahtasi_drawings';
+
+    /**
+     * Benzersiz soru anahtarı üretir: category + subject + stage + topic + question id/index
+     * Aynı konudaki farklı soruların çizimleri birbirine karışmaz.
+     */
+    function getQuestionKey(question, index) {
+      if (!question) return `index_${index}`;
+      const qId = question.id != null ? question.id : index + 1;
+      return `${question.category}|||${question.subject}|||${question.stage}|||${question.topic}|||${qId}`;
+    }
+
+    /**
+     * Çizimleri localStorage'a kalıcı olarak kaydeder.
+     */
+    function saveDrawingsToLocalStorage() {
+      try {
+        localStorage.setItem(DRAWINGS_STORAGE_KEY, JSON.stringify(drawingsByQuestion));
+      } catch (e) {
+        console.warn('Çizimler localStorage\'a kaydedilemedi:', e);
+      }
+    }
+
+    /**
+     * Çizimleri localStorage'dan yükler.
+     */
+    function loadDrawingsFromLocalStorage() {
+      try {
+        const raw = localStorage.getItem(DRAWINGS_STORAGE_KEY);
+        if (raw) {
+          drawingsByQuestion = JSON.parse(raw);
+        }
+      } catch (e) {
+        console.warn('Çizimler localStorage\'dan okunamadı:', e);
+        drawingsByQuestion = {};
+      }
+    }
+
+    /**
+     * Mevcut sorunun çizimlerini drawingsByQuestion ve localStorage'a kaydeder.
+     */
+    function saveCurrentQuestionDrawings() {
+      if (currentIndex < 0 || currentIndex >= filteredQuestions.length) return;
+      const q = filteredQuestions[currentIndex];
+      const key = getQuestionKey(q, currentIndex);
+      drawingsByQuestion[key] = [...strokes];
+      saveDrawingsToLocalStorage();
+    }
+
     function triggerFileSelect() {
       const input = document.getElementById('universalFileInput');
       input.value = '';
@@ -761,6 +810,9 @@ drawingsByQuestion = {};
     }
 
     function onTopicChange() {
+      // Mevcut sorunun çizimlerini yeni filtreleme yapmadan önce kaydet
+      saveCurrentQuestionDrawings();
+
       const cat = document.getElementById('selCategory').value;
       const subj = document.getElementById('selSubject').value;
       const stage = document.getElementById('selStage').value;
@@ -802,12 +854,17 @@ drawingsByQuestion = {};
     }
 
     async function displayCurrentQuestion() {
-      // Restore drawings from memory for this question index
-      if (currentIndex in drawingsByQuestion && drawingsByQuestion[currentIndex].length > 0) {
-        strokes = [...drawingsByQuestion[currentIndex]];
+      // Mevcut sorunun benzersiz anahtarına göre kayıtlı çizimleri yükle
+      const q = filteredQuestions[currentIndex];
+      const key = q ? getQuestionKey(q, currentIndex) : null;
+
+      if (key && drawingsByQuestion[key] && drawingsByQuestion[key].length > 0) {
+        strokes = [...drawingsByQuestion[key]];
       } else {
         strokes = [];
       }
+      // Önceki sorunun çizimlerini ekrandan temizle ve yeni sorunun çizimlerini çiz
+      redrawAll();
       renderPalette();
 
       const txtEl = document.getElementById('question-text');
@@ -1049,10 +1106,8 @@ drawingsByQuestion = {};
       isDrawing = false;
       if (currentStroke && currentStroke.points.length > 0) {
         strokes.push(currentStroke);
-        // Save to drawingsByQuestion for current question
-        if (currentIndex >= 0) {
-          drawingsByQuestion[currentIndex] = [...strokes];
-        }
+        // Save to drawingsByQuestion using unique question key and persist to localStorage
+        saveCurrentQuestionDrawings();
       }
       currentStroke = null;
       redrawAll();
@@ -1124,18 +1179,15 @@ drawingsByQuestion = {};
     function undoStroke() {
       if (strokes.length > 0) {
         strokes.pop();
-        // Update drawingsByQuestion for current question
-        if (currentIndex >= 0) {
-          drawingsByQuestion[currentIndex] = [...strokes];
-        }
+        // Update drawingsByQuestion using unique question key and persist to localStorage
+        saveCurrentQuestionDrawings();
         redrawAll();
       }
     }
 
     function clearCanvas() {
-      if (currentIndex >= 0) {
-        drawingsByQuestion[currentIndex] = [];
-      }
+      // Save empty strokes for current question using unique key and persist
+      saveCurrentQuestionDrawings();
       strokes = [];
       currentStroke = null;
       redrawAll();
@@ -1147,81 +1199,120 @@ drawingsByQuestion = {};
         return;
       }
 
-      setStatus('📄 PDF hazırlanıyor...');
-
       // Backup original state
       const originalIndex = currentIndex;
       const originalStrokes = [...strokes];
 
       const { jsPDF } = window.jspdf;
-      const pdf = new jsPDF('p', 'mm', 'a4');
-      const imgAspect = document.getElementById('board-container').getBoundingClientRect();
-      const pageWidth = 210; // A4 width in mm
-      const pageHeight = 297; // A4 height in mm
-      const margin = 10;
 
-      for (let i = 0; i < filteredQuestions.length; i++) {
-        currentIndex = i;
-        if (drawingsByQuestion[i] && drawingsByQuestion[i].length > 0) {
-          strokes = [...drawingsByQuestion[i]];
-        } else {
-          strokes = [];
-        }
-        redrawAll();
+      // Determine orientation from board container aspect ratio
+      const container = document.getElementById('board-container');
+      const rect = container.getBoundingClientRect();
+      const isLandscape = rect.width > rect.height;
+      const pdf = new jsPDF(isLandscape ? 'l' : 'p', 'mm', 'a4');
+      const pageWidth = isLandscape ? 297 : 210;
+      const pageHeight = isLandscape ? 210 : 297;
+      const margin = 6;
 
-        // Display the question (text/image) by re-running the display logic pieces
-        const txtEl = document.getElementById('question-text');
-        const imgEl = document.getElementById('question-image');
-        const q = filteredQuestions[i];
+      // Hide the toggle-sidebar button during capture
+      const toggleBtn = document.getElementById('toggle-sidebar-btn');
+      const toggleBtnWasVisible = toggleBtn && toggleBtn.style.display !== 'none';
+      if (toggleBtn) toggleBtn.style.display = 'none';
 
-        if (activeObjectUrl) {
-          URL.revokeObjectURL(activeObjectUrl);
-          activeObjectUrl = null;
-        }
+      // Build a meaningful filename from current topic
+      const cat = document.getElementById('selCategory')?.value || 'Konu';
+      const subj = document.getElementById('selSubject')?.value || 'Ders';
+      const stage = document.getElementById('selStage')?.value || 'Asama';
+      const topic = document.getElementById('selTopic')?.value || 'Genel';
+      const safeTopic = topic.replace(/[^\w\s-]/gi, '_').trim().replace(/\s+/g, '_');
+      const fileName = `${cat}_${subj}_${stage}_${safeTopic}_Cozumler.pdf`.replace(/__+/g, '_');
 
-        txtEl.textContent = q.text || '';
-        txtEl.style.display = q.text ? 'block' : 'none';
+      let captureError = null;
 
-        if (q.imageName) {
-          const blob = await getImageBlob(q.imageName);
-          if (blob) {
-            activeObjectUrl = URL.createObjectURL(blob);
-            imgEl.src = activeObjectUrl;
-            imgEl.style.display = 'block';
+      try {
+        for (let i = 0; i < filteredQuestions.length; i++) {
+          setStatus(`📄 PDF hazırlanıyor: Soru ${i + 1} / ${filteredQuestions.length}...`);
+
+          currentIndex = i;
+          const q = filteredQuestions[i];
+          const key = getQuestionKey(q, i);
+
+          // Load this question's stored drawings
+          if (drawingsByQuestion[key] && drawingsByQuestion[key].length > 0) {
+            strokes = [...drawingsByQuestion[key]];
+          } else {
+            strokes = [];
+          }
+          redrawAll();
+
+          // Display question text and image
+          const txtEl = document.getElementById('question-text');
+          const imgEl = document.getElementById('question-image');
+
+          if (activeObjectUrl) {
+            URL.revokeObjectURL(activeObjectUrl);
+            activeObjectUrl = null;
+          }
+
+          txtEl.textContent = q.text || '';
+          txtEl.style.display = q.text ? 'block' : 'none';
+
+          if (q.imageName) {
+            const blob = await getImageBlob(q.imageName);
+            if (blob) {
+              activeObjectUrl = URL.createObjectURL(blob);
+              imgEl.src = activeObjectUrl;
+              imgEl.style.display = 'block';
+            } else {
+              imgEl.style.display = 'none';
+            }
           } else {
             imgEl.style.display = 'none';
           }
-        } else {
-          imgEl.style.display = 'none';
+
+          // Ensure layout settles and image loads before capture
+          await new Promise(r => setTimeout(r, 100));
+
+          const canvasEl = await html2canvas(document.getElementById('board-container'), {
+            backgroundColor: '#ffffff',
+            scale: 2,
+            logging: false,
+            useCORS: true
+          });
+
+          const imgData = canvasEl.toDataURL('image/png');
+          const imgWidth = pageWidth - 2 * margin;
+          const imgHeight = canvasEl.height * imgWidth / canvasEl.width;
+
+          if (i > 0) {
+            pdf.addPage();
+          }
+          pdf.addImage(imgData, 'PNG', margin, margin, imgWidth, imgHeight);
         }
 
-        // Small delay to allow DOM/image to render before capture
-        await new Promise(r => setTimeout(r, 50));
+        // Restore original state
+        currentIndex = originalIndex;
+        strokes = originalStrokes;
+        displayCurrentQuestion();
 
-        const canvasEl = await html2canvas(document.getElementById('board-container'), {
-          backgroundColor: '#ffffff',
-          scale: 2,
-          logging: false,
-          useCORS: true
-        });
-
-        const imgData = canvasEl.toDataURL('image/png');
-        const imgWidth = pageWidth - 2 * margin;
-        const imgHeight = canvasEl.height * imgWidth / canvasEl.width;
-
-        if (i > 0) {
-          pdf.addPage();
+        pdf.save(fileName);
+        setStatus(`✅ PDF indirildi: ${fileName}`);
+      } catch (err) {
+        captureError = err;
+        console.error('PDF oluşturma hatası:', err);
+        setStatus('❌ PDF oluşturulurken hata oluştu');
+      } finally {
+        // Always restore the toggle button
+        if (toggleBtn && toggleBtnWasVisible) {
+          toggleBtn.style.display = '';
         }
-        pdf.addImage(imgData, 'PNG', margin, margin, imgWidth, imgHeight);
+        // Ensure original state is restored even on error
+        if (captureError) {
+          currentIndex = originalIndex;
+          strokes = originalStrokes;
+          displayCurrentQuestion();
+        }
       }
-
-      // Restore original state
-      currentIndex = originalIndex;
-      strokes = originalStrokes;
-      displayCurrentQuestion();
-
-      pdf.save('Olimpiyat_Tahtasi_Cozumler.pdf');
-      setStatus('✅ PDF indirildi');
     }
 
     async function syncFromCloud(manual = false) {
@@ -1275,6 +1366,7 @@ drawingsByQuestion = {};
 
     window.addEventListener('DOMContentLoaded', async () => {
       resizeCanvas();
+      loadDrawingsFromLocalStorage();
       await loadFromOfflineDB();
       await syncFromCloud(false);
     });
