@@ -1316,6 +1316,7 @@ drawingsByQuestion = {};
     }
 
     async function syncFromCloud(manual = false) {
+      setStatus('⏳ Bulut kontrol ediliyor...');
       // file:// protokolünden açılıyorsa tarayıcı fetch isteklerini engelleyebilir (CORS / dosya erişimi)
       if (location.protocol === 'file:') {
         const fileMsg = '❌ Bu sayfa file:// protokolünden açıldığı için bulut (fetch) istekleri tarayıcı tarafından engellenebilir. Lütfen sayfayı bir yerel sunucu üzerinden açın (ör. http://localhost / VS Code Live Server).';
@@ -1382,6 +1383,7 @@ drawingsByQuestion = {};
     }
 
     window.addEventListener('DOMContentLoaded', async () => {
+      setStatus('Hazır — JS Aktif');
       resizeCanvas();
       loadDrawingsFromLocalStorage();
       await loadFromOfflineDB();
