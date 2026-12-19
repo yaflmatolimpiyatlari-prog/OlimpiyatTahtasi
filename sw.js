@@ -1,4 +1,4 @@
-const CACHE_NAME = 'olimpiyat-tahtasi-v2';
+const CACHE_NAME = 'olimpiyat-tahtasi-v3';
 const ASSETS = [
   './',
   './index.html',

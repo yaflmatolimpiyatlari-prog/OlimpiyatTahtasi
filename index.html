@@ -1,6 +1,14 @@
 <!DOCTYPE html>
 <html lang="tr">
 <head>
+  <script>
+    window.onerror = function(msg, url, line, col, err) {
+      alert("JS HATASI: " + msg + "\nSatır: " + line + " Sütun: " + col);
+    };
+    window.addEventListener("unhandledrejection", function(e) {
+      alert("PROMISE HATASI: " + e.reason);
+    });
+  </script>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" />
   <meta name="apple-mobile-web-app-capable" content="yes" />
@@ -881,7 +889,6 @@ drawingsByQuestion = {};
         return;
       }
 
-      const q = filteredQuestions[currentIndex];
       txtEl.textContent = q.text || '';
       txtEl.style.display = q.text ? 'block' : 'none';
 
