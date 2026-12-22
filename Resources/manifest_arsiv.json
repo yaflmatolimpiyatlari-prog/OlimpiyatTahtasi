@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-19T21:39:41.1103730Z",
+  "updatedAt": "2026-12-22T10:30:34.7790093Z",
   "files": [
     {
       "type": "json",
       "fileName": "11_Sinif_Matematik.json",
       "path": "Resources/Raw/11_Sinif_Matematik.json",
-      "hash": "F0D9B2FE1E9A90F7BAB1DF79C7B4EBD342810B26499A7DADED0F06BD0293B7D0"
+      "hash": "B314B41944C64A3F60CBC123C11A666544253C3A29D1498524FED9328FBB423E"
     },
     {
       "type": "json",
@@ -3312,6 +3312,594 @@
       "fileName": "s_11_sinif_karesel_karekok_rasyonel_fonksiyonlar_054.png",
       "path": "Resources/Images/s_11_sinif_karesel_karekok_rasyonel_fonksiyonlar_054.png",
       "hash": "172DB521893A15EC0704E6B2CD2BB9B96ED532ABF0C1989E5F340AF77A1C11BC"
+    },
+    {
+      "type": "image",
+      "fileName": "s_11_sinif_trigonometrik_fonksiyonlar_iii_001.png",
+      "path": "Resources/Images/s_11_sinif_trigonometrik_fonksiyonlar_iii_001.png",
+      "hash": "65D589B623F29781AABBB7695D26055644F7135EB09333C4300BDC8F64E572EF"
+    },
+    {
+      "type": "image",
+      "fileName": "s_11_sinif_trigonometrik_fonksiyonlar_iii_002.png",
+      "path": "Resources/Images/s_11_sinif_trigonometrik_fonksiyonlar_iii_002.png",
+      "hash": "E2C726E34502D66E6887ADE4ED19DB493E0041E8CF134960E3C4AC74E2ED97B9"
+    },
+    {
+      "type": "image",
+      "fileName": "s_11_sinif_trigonometrik_fonksiyonlar_iii_003.png",
+      "path": "Resources/Images/s_11_sinif_trigonometrik_fonksiyonlar_iii_003.png",
+      "hash": "5F56772FF04DFAF68ADD24FD4BBE3EFE82FA6DDF9E96105336026918C492834B"
+    },
+    {
+      "type": "image",
+      "fileName": "s_11_sinif_trigonometrik_fonksiyonlar_iii_004.png",
+      "path": "Resources/Images/s_11_sinif_trigonometrik_fonksiyonlar_iii_004.png",
+      "hash": "6B152342E8750C610228F821C0248F2FEFBAE7AC6F55737310EAB870D63CDDDC"
+    },
+    {
+      "type": "image",
+      "fileName": "s_11_sinif_trigonometrik_fonksiyonlar_iii_005.png",
+      "path": "Resources/Images/s_11_sinif_trigonometrik_fonksiyonlar_iii_005.png",
+      "hash": "D3639098CD2B4B3EA1CC3DA363F38E5AF9EC06D21088336544DCDD50F8ADF289"
+    },
+    {
+      "type": "image",
+      "fileName": "s_11_sinif_trigonometrik_fonksiyonlar_iii_006.png",
+      "path": "Resources/Images/s_11_sinif_trigonometrik_fonksiyonlar_iii_006.png",
+      "hash": "DF577140D932BE6B3799249B5B6509FFD3AEBE5C66D48DBDEDB87EC3D7B39870"
+    },
+    {
+      "type": "image",
+      "fileName": "s_11_sinif_trigonometrik_fonksiyonlar_iii_007.png",
+      "path": "Resources/Images/s_11_sinif_trigonometrik_fonksiyonlar_iii_007.png",
+      "hash": "289C2CFB6641ADE17148BB6EB46684068EE15AC4B0D69D4C387531E8A6075A06"
+    },
+    {
+      "type": "image",
+      "fileName": "s_11_sinif_trigonometrik_fonksiyonlar_iii_008.png",
+      "path": "Resources/Images/s_11_sinif_trigonometrik_fonksiyonlar_iii_008.png",
+      "hash": "E35B45D3057DB46B8B4A175550B2DA2E84E6E6BD1E0567783213176F7BF0187D"
+    },
+    {
+      "type": "image",
+      "fileName": "s_11_sinif_trigonometrik_fonksiyonlar_iii_009.png",
+      "path": "Resources/Images/s_11_sinif_trigonometrik_fonksiyonlar_iii_009.png",
+      "hash": "FBF32BC64226159351A7045C90DD0516730B20F85E24A91AF786C06E802AB531"
+    },
+    {
+      "type": "image",
+      "fileName": "s_11_sinif_trigonometrik_fonksiyonlar_iii_010.png",
+      "path": "Resources/Images/s_11_sinif_trigonometrik_fonksiyonlar_iii_010.png",
+      "hash": "9BDB9D2EA9C647BC5D52F4EBB8081F3C1622B72C735C17D8D3E88BB1F397D5A5"
+    },
+    {
+      "type": "image",
+      "fileName": "s_11_sinif_trigonometrik_fonksiyonlar_iii_011.png",
+      "path": "Resources/Images/s_11_sinif_trigonometrik_fonksiyonlar_iii_011.png",
+      "hash": "E0996EC3F56EC53550667085054108F9B9A4EC1C2AE2C083E14F8CD8D7921910"
+    },
+    {
+      "type": "image",
+      "fileName": "s_11_sinif_trigonometrik_fonksiyonlar_iii_012.png",
+      "path": "Resources/Images/s_11_sinif_trigonometrik_fonksiyonlar_iii_012.png",
+      "hash": "B363665A3C8795B63EB633828C8D3732C7E497563C7851ACC50037B6352759AB"
+    },
+    {
+      "type": "image",
+      "fileName": "s_11_sinif_trigonometrik_fonksiyonlar_iii_013.png",
+      "path": "Resources/Images/s_11_sinif_trigonometrik_fonksiyonlar_iii_013.png",
+      "hash": "3B1866DF4DAE9CEAAC32DA3BED162BA57B746591A724F5E9FB1B46D1367F4A13"
+    },
+    {
+      "type": "image",
+      "fileName": "s_11_sinif_trigonometrik_fonksiyonlar_iii_014.png",
+      "path": "Resources/Images/s_11_sinif_trigonometrik_fonksiyonlar_iii_014.png",
+      "hash": "F6B9620A205F90286B60C3BCB724373C5E9545E205FB7507754A1FB0FAA5D95F"
+    },
+    {
+      "type": "image",
+      "fileName": "s_11_sinif_trigonometrik_fonksiyonlar_iii_015.png",
+      "path": "Resources/Images/s_11_sinif_trigonometrik_fonksiyonlar_iii_015.png",
+      "hash": "E28B75E23B5ACB54CE7ECFD6FE659ABB9B914D9F082AF583D8D1AB8C54D8A1A2"
+    },
+    {
+      "type": "image",
+      "fileName": "s_11_sinif_trigonometrik_fonksiyonlar_iii_016.png",
+      "path": "Resources/Images/s_11_sinif_trigonometrik_fonksiyonlar_iii_016.png",
+      "hash": "8BA018D3B3A140916B22BDDBDEDE24EBC307994914F10D968C051359D261DFF6"
+    },
+    {
+      "type": "image",
+      "fileName": "s_11_sinif_trigonometrik_fonksiyonlar_iii_017.png",
+      "path": "Resources/Images/s_11_sinif_trigonometrik_fonksiyonlar_iii_017.png",
+      "hash": "66565A6D5619F4FAB567FE6FF155B90B0348C29C328B0623807AD58F8D15F21E"
+    },
+    {
+      "type": "image",
+      "fileName": "s_11_sinif_trigonometrik_fonksiyonlar_iii_018.png",
+      "path": "Resources/Images/s_11_sinif_trigonometrik_fonksiyonlar_iii_018.png",
+      "hash": "D101B5F29E04E6EE18128B4DA9CA6D8C6B699986BB9E44B7B47A15D9507A08BD"
+    },
+    {
+      "type": "image",
+      "fileName": "s_11_sinif_trigonometrik_fonksiyonlar_iii_019.png",
+      "path": "Resources/Images/s_11_sinif_trigonometrik_fonksiyonlar_iii_019.png",
+      "hash": "AC4A463A4D2079622E4F9738D4E9D8CAD3A70E8114EB33BB0859C06E2AB31498"
+    },
+    {
+      "type": "image",
+      "fileName": "s_11_sinif_trigonometrik_fonksiyonlar_iii_020.png",
+      "path": "Resources/Images/s_11_sinif_trigonometrik_fonksiyonlar_iii_020.png",
+      "hash": "FFAFEA62B21E622DF84C4F6A0C6220E504A0815EBAC101C3FB1DA7B1390E30A9"
+    },
+    {
+      "type": "image",
+      "fileName": "s_11_sinif_trigonometrik_fonksiyonlar_iii_021.png",
+      "path": "Resources/Images/s_11_sinif_trigonometrik_fonksiyonlar_iii_021.png",
+      "hash": "4ACA0C0907AA5E7FBCAE9089C384E11DF9B9EFC81292F08F65B3B0F546111BBD"
+    },
+    {
+      "type": "image",
+      "fileName": "s_11_sinif_trigonometrik_fonksiyonlar_iii_022.png",
+      "path": "Resources/Images/s_11_sinif_trigonometrik_fonksiyonlar_iii_022.png",
+      "hash": "FA61483B7766904A3F8D29C48A79124CB40C252EA04FC70F35B6220E6ED99A90"
+    },
+    {
+      "type": "image",
+      "fileName": "s_11_sinif_trigonometrik_fonksiyonlar_iii_023.png",
+      "path": "Resources/Images/s_11_sinif_trigonometrik_fonksiyonlar_iii_023.png",
+      "hash": "D58E50D3E94064EE6710EF20EB4B187A30CB7026524CBCDE0862F870A4392C15"
+    },
+    {
+      "type": "image",
+      "fileName": "s_11_sinif_trigonometrik_fonksiyonlar_iii_024.png",
+      "path": "Resources/Images/s_11_sinif_trigonometrik_fonksiyonlar_iii_024.png",
+      "hash": "C6F021C195F4B56391DF3BAFE47CA1CBB4B12EBC8126CAB292D789A26D04EABA"
+    },
+    {
+      "type": "image",
+      "fileName": "s_11_sinif_trigonometrik_fonksiyonlar_iii_025.png",
+      "path": "Resources/Images/s_11_sinif_trigonometrik_fonksiyonlar_iii_025.png",
+      "hash": "3254332CB18D3EC31181F451DD16DE4C38AE08AB3F44EA21AC46FB6E4CDA79A5"
+    },
+    {
+      "type": "image",
+      "fileName": "s_11_sinif_trigonometrik_fonksiyonlar_iii_026.png",
+      "path": "Resources/Images/s_11_sinif_trigonometrik_fonksiyonlar_iii_026.png",
+      "hash": "8B67ED4FE1C85A0988C6BB921607C270C30C06A3C1CA13493DE47ECEB6B40BD9"
+    },
+    {
+      "type": "image",
+      "fileName": "s_11_sinif_trigonometrik_fonksiyonlar_iii_027.png",
+      "path": "Resources/Images/s_11_sinif_trigonometrik_fonksiyonlar_iii_027.png",
+      "hash": "D58E50D3E94064EE6710EF20EB4B187A30CB7026524CBCDE0862F870A4392C15"
+    },
+    {
+      "type": "image",
+      "fileName": "s_11_sinif_trigonometrik_fonksiyonlar_iii_028.png",
+      "path": "Resources/Images/s_11_sinif_trigonometrik_fonksiyonlar_iii_028.png",
+      "hash": "C6F021C195F4B56391DF3BAFE47CA1CBB4B12EBC8126CAB292D789A26D04EABA"
+    },
+    {
+      "type": "image",
+      "fileName": "s_11_sinif_trigonometrik_fonksiyonlar_iii_029.png",
+      "path": "Resources/Images/s_11_sinif_trigonometrik_fonksiyonlar_iii_029.png",
+      "hash": "BDAF899075FAA6428BFF1D54857F6395C3200BE29E8367369945253B9CAEF8D0"
+    },
+    {
+      "type": "image",
+      "fileName": "s_11_sinif_trigonometrik_fonksiyonlar_iii_030.png",
+      "path": "Resources/Images/s_11_sinif_trigonometrik_fonksiyonlar_iii_030.png",
+      "hash": "278992E0407DA7877497504F5D52DBDDE454940090503656911FFE73968AFA8C"
+    },
+    {
+      "type": "image",
+      "fileName": "s_11_sinif_trigonometrik_fonksiyonlar_iii_031.png",
+      "path": "Resources/Images/s_11_sinif_trigonometrik_fonksiyonlar_iii_031.png",
+      "hash": "D58E50D3E94064EE6710EF20EB4B187A30CB7026524CBCDE0862F870A4392C15"
+    },
+    {
+      "type": "image",
+      "fileName": "s_11_sinif_trigonometrik_fonksiyonlar_iii_032.png",
+      "path": "Resources/Images/s_11_sinif_trigonometrik_fonksiyonlar_iii_032.png",
+      "hash": "C6F021C195F4B56391DF3BAFE47CA1CBB4B12EBC8126CAB292D789A26D04EABA"
+    },
+    {
+      "type": "image",
+      "fileName": "s_11_sinif_trigonometrik_fonksiyonlar_iii_033.png",
+      "path": "Resources/Images/s_11_sinif_trigonometrik_fonksiyonlar_iii_033.png",
+      "hash": "135381C7D0EE02839A3E3C1D0AB7317047B595D0D51A3B8CCCFDAC8B43C24927"
+    },
+    {
+      "type": "image",
+      "fileName": "s_11_sinif_trigonometrik_fonksiyonlar_iii_034.png",
+      "path": "Resources/Images/s_11_sinif_trigonometrik_fonksiyonlar_iii_034.png",
+      "hash": "F703FA5A4960292FAEA3319D7B08138DF4B5CDF950DA69552C0ADDADD2EC8A07"
+    },
+    {
+      "type": "image",
+      "fileName": "s_11_sinif_trigonometrik_fonksiyonlar_iii_035.png",
+      "path": "Resources/Images/s_11_sinif_trigonometrik_fonksiyonlar_iii_035.png",
+      "hash": "D58E50D3E94064EE6710EF20EB4B187A30CB7026524CBCDE0862F870A4392C15"
+    },
+    {
+      "type": "image",
+      "fileName": "s_11_sinif_trigonometrik_fonksiyonlar_iii_036.png",
+      "path": "Resources/Images/s_11_sinif_trigonometrik_fonksiyonlar_iii_036.png",
+      "hash": "C6F021C195F4B56391DF3BAFE47CA1CBB4B12EBC8126CAB292D789A26D04EABA"
+    },
+    {
+      "type": "image",
+      "fileName": "s_11_sinif_trigonometrik_fonksiyonlar_iii_037.png",
+      "path": "Resources/Images/s_11_sinif_trigonometrik_fonksiyonlar_iii_037.png",
+      "hash": "EE43A6F03B1D7DD3D1EE1CACDD49ADF4339619F83E89D3A2EAD3651791A43CF2"
+    },
+    {
+      "type": "image",
+      "fileName": "s_11_sinif_trigonometrik_fonksiyonlar_iii_038.png",
+      "path": "Resources/Images/s_11_sinif_trigonometrik_fonksiyonlar_iii_038.png",
+      "hash": "E15F48873E73A123D703D55B6E90142164A24516325F2F8A00A1274075ECE1D7"
+    },
+    {
+      "type": "image",
+      "fileName": "s_11_sinif_trigonometrik_fonksiyonlar_iii_039.png",
+      "path": "Resources/Images/s_11_sinif_trigonometrik_fonksiyonlar_iii_039.png",
+      "hash": "C037532088C309DD4AE5B7F6672913D356A98002964375927F995A0D210345A8"
+    },
+    {
+      "type": "image",
+      "fileName": "s_11_sinif_trigonometrik_fonksiyonlar_iii_040.png",
+      "path": "Resources/Images/s_11_sinif_trigonometrik_fonksiyonlar_iii_040.png",
+      "hash": "AED847E4DC9FF96DDAF3461BAC7389996FD92EE277A1E1041CF90C0BF3242B26"
+    },
+    {
+      "type": "image",
+      "fileName": "s_11_sinif_trigonometrik_fonksiyonlar_iii_041.png",
+      "path": "Resources/Images/s_11_sinif_trigonometrik_fonksiyonlar_iii_041.png",
+      "hash": "0F3A616F33F5D6A0684FC2EF15BADD9CE36BC0E1A342B13C7839A912D60A8868"
+    },
+    {
+      "type": "image",
+      "fileName": "s_11_sinif_trigonometrik_fonksiyonlar_iii_042.png",
+      "path": "Resources/Images/s_11_sinif_trigonometrik_fonksiyonlar_iii_042.png",
+      "hash": "E752F06F75A40DD0CE29723A20ADFB4538C07D1699225C041FE9A5BC02EC47E8"
+    },
+    {
+      "type": "image",
+      "fileName": "s_11_sinif_trigonometrik_fonksiyonlar_iii_043.png",
+      "path": "Resources/Images/s_11_sinif_trigonometrik_fonksiyonlar_iii_043.png",
+      "hash": "48AF93A250D3113EF33502D0ACF5E43B4C09EED9EC7856D728870C643D09118E"
+    },
+    {
+      "type": "image",
+      "fileName": "s_11_sinif_trigonometrik_fonksiyonlar_iii_044.png",
+      "path": "Resources/Images/s_11_sinif_trigonometrik_fonksiyonlar_iii_044.png",
+      "hash": "0747C3BD92C3F8CEDD9484D9B84C92C3F81B8A4951ABA99053A5938DCEADF503"
+    },
+    {
+      "type": "image",
+      "fileName": "s_11_sinif_trigonometrik_fonksiyonlar_iii_045.png",
+      "path": "Resources/Images/s_11_sinif_trigonometrik_fonksiyonlar_iii_045.png",
+      "hash": "83DD821EFC5975188BC30EC982BDEFE33379DEAA61D73BFD6A7A4DB990A7B5BC"
+    },
+    {
+      "type": "image",
+      "fileName": "s_11_sinif_trigonometrik_fonksiyonlar_iii_046.png",
+      "path": "Resources/Images/s_11_sinif_trigonometrik_fonksiyonlar_iii_046.png",
+      "hash": "8BD245B2C7D5D5F5CF9BE031FDA1CDF0E43FEA59C3D701FEA231812A4D32ACB9"
+    },
+    {
+      "type": "image",
+      "fileName": "s_11_sinif_trigonometrik_fonksiyonlar_iii_047.png",
+      "path": "Resources/Images/s_11_sinif_trigonometrik_fonksiyonlar_iii_047.png",
+      "hash": "D57AA873B58737D03718876479534D63FF03D9CD27A89C83F19D1C055B41CCF0"
+    },
+    {
+      "type": "image",
+      "fileName": "s_11_sinif_trigonometrik_fonksiyonlar_iii_048.png",
+      "path": "Resources/Images/s_11_sinif_trigonometrik_fonksiyonlar_iii_048.png",
+      "hash": "DD114D37606529878634D4D91C04DC07C5D5A8A3CA41C1A4AD5753B39DBDC3CF"
+    },
+    {
+      "type": "image",
+      "fileName": "s_11_sinif_trigonometrik_fonksiyonlar_iii_049.png",
+      "path": "Resources/Images/s_11_sinif_trigonometrik_fonksiyonlar_iii_049.png",
+      "hash": "E5F46D3D87B28D0EBC4AD0A67F2A34C321D5F5D45142A48162EE1511EF3E5127"
+    },
+    {
+      "type": "image",
+      "fileName": "s_11_sinif_trigonometrik_fonksiyonlar_iii_050.png",
+      "path": "Resources/Images/s_11_sinif_trigonometrik_fonksiyonlar_iii_050.png",
+      "hash": "62E9376F5FCDB49D92346278B3D70CEE4B2717816D5EB9D5261810A04B94B7F6"
+    },
+    {
+      "type": "image",
+      "fileName": "s_11_sinif_trigonometrik_fonksiyonlar_iii_051.png",
+      "path": "Resources/Images/s_11_sinif_trigonometrik_fonksiyonlar_iii_051.png",
+      "hash": "92580950F2343FE5531D9CB61C0FB4F65265791B02393F10D844AC9A81DF705B"
+    },
+    {
+      "type": "image",
+      "fileName": "s_11_sinif_trigonometrik_fonksiyonlar_iii_052.png",
+      "path": "Resources/Images/s_11_sinif_trigonometrik_fonksiyonlar_iii_052.png",
+      "hash": "1340025DA92BA04BBBC1327050D150C30EAD634BB4D38572C21DE85B98AAA0AE"
+    },
+    {
+      "type": "image",
+      "fileName": "s_11_sinif_trigonometrik_fonksiyonlar_iii_053.png",
+      "path": "Resources/Images/s_11_sinif_trigonometrik_fonksiyonlar_iii_053.png",
+      "hash": "4938B3A2D3DBDCDF6FACBC1CDE0B8013C4CCFF518BF3DC053CAF3F9ED3F738C0"
+    },
+    {
+      "type": "image",
+      "fileName": "s_11_sinif_trigonometrik_fonksiyonlar_iii_054.png",
+      "path": "Resources/Images/s_11_sinif_trigonometrik_fonksiyonlar_iii_054.png",
+      "hash": "F0376343B95597832FD0C59CEBED0A1CB771868C4C47D9B7E9A67E80D8409567"
+    },
+    {
+      "type": "image",
+      "fileName": "s_11_sinif_trigonometrik_fonksiyonlar_iii_055.png",
+      "path": "Resources/Images/s_11_sinif_trigonometrik_fonksiyonlar_iii_055.png",
+      "hash": "3554575AA7430D3CD48425410021295EE7DAB3264FE2EDD3C51C3586A29AC3AE"
+    },
+    {
+      "type": "image",
+      "fileName": "s_11_sinif_trigonometrik_fonksiyonlar_iii_056.png",
+      "path": "Resources/Images/s_11_sinif_trigonometrik_fonksiyonlar_iii_056.png",
+      "hash": "901BFF173F442D04DD21A324326419E22F5533292DE534CECEC402935A1A7F9F"
+    },
+    {
+      "type": "image",
+      "fileName": "s_11_sinif_trigonometrik_fonksiyonlar_iii_057.png",
+      "path": "Resources/Images/s_11_sinif_trigonometrik_fonksiyonlar_iii_057.png",
+      "hash": "99680941215F17A39920771260D2C3578C9CCE8BF18D695DC0072D7C72C9164B"
+    },
+    {
+      "type": "image",
+      "fileName": "s_11_sinif_trigonometrik_fonksiyonlar_iii_058.png",
+      "path": "Resources/Images/s_11_sinif_trigonometrik_fonksiyonlar_iii_058.png",
+      "hash": "7EF88B6220B841460E1F01A3502F4A2C9CDD989548D1FD480C150A9C7AB68B99"
+    },
+    {
+      "type": "image",
+      "fileName": "s_11_sinif_trigonometrik_fonksiyonlar_iii_059.png",
+      "path": "Resources/Images/s_11_sinif_trigonometrik_fonksiyonlar_iii_059.png",
+      "hash": "ADBBFF3B1F4148ECA9C08E581777F6DC347214320F878156CA2EEE1C73E70E20"
+    },
+    {
+      "type": "image",
+      "fileName": "s_11_sinif_trigonometrik_fonksiyonlar_iii_060.png",
+      "path": "Resources/Images/s_11_sinif_trigonometrik_fonksiyonlar_iii_060.png",
+      "hash": "B542B56C91119295918EC92AE7457BBF45DB91F3701B9B0439C5FB5572482CCA"
+    },
+    {
+      "type": "image",
+      "fileName": "s_11_sinif_trigonometrik_fonksiyonlar_iii_061.png",
+      "path": "Resources/Images/s_11_sinif_trigonometrik_fonksiyonlar_iii_061.png",
+      "hash": "EF47BD837D623121787A97C7FE142450FEA0BEB48BCA5C2592D67BCD351B55B4"
+    },
+    {
+      "type": "image",
+      "fileName": "s_11_sinif_trigonometrik_fonksiyonlar_iii_062.png",
+      "path": "Resources/Images/s_11_sinif_trigonometrik_fonksiyonlar_iii_062.png",
+      "hash": "3CBBE2474EA213CAF72CA943B1393BAF21FD9850DA55379B2078C107E120B702"
+    },
+    {
+      "type": "image",
+      "fileName": "s_11_sinif_trigonometrik_fonksiyonlar_iii_063.png",
+      "path": "Resources/Images/s_11_sinif_trigonometrik_fonksiyonlar_iii_063.png",
+      "hash": "26A77FF7FAB2C53273B3CDB8D7D857C10591549F256151F39E77A18F834335E1"
+    },
+    {
+      "type": "image",
+      "fileName": "s_11_sinif_trigonometrik_fonksiyonlar_iii_064.png",
+      "path": "Resources/Images/s_11_sinif_trigonometrik_fonksiyonlar_iii_064.png",
+      "hash": "A986AEE48822328101992D4991CEA8BF3FF1B9F1AF72DBCA3117C3472ABB0203"
+    },
+    {
+      "type": "image",
+      "fileName": "s_11_sinif_trigonometrik_fonksiyonlar_iii_065.png",
+      "path": "Resources/Images/s_11_sinif_trigonometrik_fonksiyonlar_iii_065.png",
+      "hash": "6F37B6270142341878AFF770F33F3F60BF9A7C0955C48924BC99BA1C37F1052D"
+    },
+    {
+      "type": "image",
+      "fileName": "s_11_sinif_trigonometrik_fonksiyonlar_iii_066.png",
+      "path": "Resources/Images/s_11_sinif_trigonometrik_fonksiyonlar_iii_066.png",
+      "hash": "8E6DB9BD896EB27F70B23E236E228AF6EC41976405F73857E1B120FB4198B300"
+    },
+    {
+      "type": "image",
+      "fileName": "s_11_sinif_trigonometrik_fonksiyonlar_iii_067.png",
+      "path": "Resources/Images/s_11_sinif_trigonometrik_fonksiyonlar_iii_067.png",
+      "hash": "332F711B5F078ED058F6AA6F505F45E0812F77344C61F055FEAD0AF6F8FBD892"
+    },
+    {
+      "type": "image",
+      "fileName": "s_11_sinif_trigonometrik_fonksiyonlar_iii_068.png",
+      "path": "Resources/Images/s_11_sinif_trigonometrik_fonksiyonlar_iii_068.png",
+      "hash": "3E0895756394A917ECBB297B256A385C8410E6C09D10D14D36ED589681FD1966"
+    },
+    {
+      "type": "image",
+      "fileName": "s_11_sinif_trigonometrik_fonksiyonlar_iii_069.png",
+      "path": "Resources/Images/s_11_sinif_trigonometrik_fonksiyonlar_iii_069.png",
+      "hash": "3FE4FACDFABBE2930F6905573C986A336BBC52690B8599F40D5018BE2A2B8347"
+    },
+    {
+      "type": "image",
+      "fileName": "s_11_sinif_trigonometrik_fonksiyonlar_iii_070.png",
+      "path": "Resources/Images/s_11_sinif_trigonometrik_fonksiyonlar_iii_070.png",
+      "hash": "90B1E5F59F952742E60E5FF91BEDAAE461542B12C9C302903E78C4FE9265529B"
+    },
+    {
+      "type": "image",
+      "fileName": "s_11_sinif_trigonometrik_fonksiyonlar_iii_071.png",
+      "path": "Resources/Images/s_11_sinif_trigonometrik_fonksiyonlar_iii_071.png",
+      "hash": "802D72C767F8F5E3A25CACEAE6DB0C73ABC79FBF0DDF768EDC533041CBE23A23"
+    },
+    {
+      "type": "image",
+      "fileName": "s_11_sinif_trigonometrik_fonksiyonlar_iii_072.png",
+      "path": "Resources/Images/s_11_sinif_trigonometrik_fonksiyonlar_iii_072.png",
+      "hash": "8852F6AE390AC75E07640E450CB70A019777844577C54227FB166AA13ADB7B4E"
+    },
+    {
+      "type": "image",
+      "fileName": "s_11_sinif_trigonometrik_fonksiyonlar_iii_073.png",
+      "path": "Resources/Images/s_11_sinif_trigonometrik_fonksiyonlar_iii_073.png",
+      "hash": "27298CB546FC5C938CBE9E1185453FF8A5857AB9A92A5E50FF67934A616739D3"
+    },
+    {
+      "type": "image",
+      "fileName": "s_11_sinif_trigonometrik_fonksiyonlar_iii_074.png",
+      "path": "Resources/Images/s_11_sinif_trigonometrik_fonksiyonlar_iii_074.png",
+      "hash": "636E3BAA60E1A223C5F299A4EA16E103FF48A7C09D3167EC16FDBD35F3654CAB"
+    },
+    {
+      "type": "image",
+      "fileName": "s_11_sinif_trigonometrik_fonksiyonlar_iii_075.png",
+      "path": "Resources/Images/s_11_sinif_trigonometrik_fonksiyonlar_iii_075.png",
+      "hash": "066CDC367F8CE7B9139D017467883C716170D7A8C2F803D500242F4FBAB31FBC"
+    },
+    {
+      "type": "image",
+      "fileName": "s_11_sinif_trigonometrik_fonksiyonlar_iii_076.png",
+      "path": "Resources/Images/s_11_sinif_trigonometrik_fonksiyonlar_iii_076.png",
+      "hash": "FA195D8A1E4089EF70C48D019B4620E2761095CD34BDFFB0F3C13AF908E5F095"
+    },
+    {
+      "type": "image",
+      "fileName": "s_11_sinif_trigonometrik_fonksiyonlar_iii_077.png",
+      "path": "Resources/Images/s_11_sinif_trigonometrik_fonksiyonlar_iii_077.png",
+      "hash": "6AD159C547BEFC0815E60E1B305F338EED666E35712357E82EF7EF53524BB653"
+    },
+    {
+      "type": "image",
+      "fileName": "s_11_sinif_trigonometrik_fonksiyonlar_iii_078.png",
+      "path": "Resources/Images/s_11_sinif_trigonometrik_fonksiyonlar_iii_078.png",
+      "hash": "8329E208E41FC08B77774D0D9901E6F1426033AA940C4DA2BC79C2AB9D502024"
+    },
+    {
+      "type": "image",
+      "fileName": "s_11_sinif_trigonometrik_fonksiyonlar_iii_079.png",
+      "path": "Resources/Images/s_11_sinif_trigonometrik_fonksiyonlar_iii_079.png",
+      "hash": "699D0B5B5C0A5335FC116544947553EB288C576C8DB559ADE7F243FC531F6EC5"
+    },
+    {
+      "type": "image",
+      "fileName": "s_11_sinif_trigonometrik_fonksiyonlar_iii_080.png",
+      "path": "Resources/Images/s_11_sinif_trigonometrik_fonksiyonlar_iii_080.png",
+      "hash": "DCBC3CDD7A392A54032393D5F1F4705DD50BB28C39F24C4A294F27CA6A3D114E"
+    },
+    {
+      "type": "image",
+      "fileName": "s_11_sinif_trigonometrik_fonksiyonlar_iii_081.png",
+      "path": "Resources/Images/s_11_sinif_trigonometrik_fonksiyonlar_iii_081.png",
+      "hash": "18B1462CE321EF7839AE13CBDA54D7FE20E0CBE1BF980D8B55130BDBCEF09070"
+    },
+    {
+      "type": "image",
+      "fileName": "s_11_sinif_trigonometrik_fonksiyonlar_iii_082.png",
+      "path": "Resources/Images/s_11_sinif_trigonometrik_fonksiyonlar_iii_082.png",
+      "hash": "E167C7D8A7B8AF7BB65C932C45AE196D5565613643DA193E7D600151D7C84EB9"
+    },
+    {
+      "type": "image",
+      "fileName": "s_11_sinif_trigonometrik_fonksiyonlar_iii_083.png",
+      "path": "Resources/Images/s_11_sinif_trigonometrik_fonksiyonlar_iii_083.png",
+      "hash": "C5EFB079B4A2293A1C9BDE76FCE9B6E07E22D5E113FDFA1C80E693597FB0ADF3"
+    },
+    {
+      "type": "image",
+      "fileName": "s_11_sinif_trigonometrik_fonksiyonlar_iii_084.png",
+      "path": "Resources/Images/s_11_sinif_trigonometrik_fonksiyonlar_iii_084.png",
+      "hash": "42B387D0C17DB80EE08371EC7A0D4902096144F9F593F855785FD926F6412834"
+    },
+    {
+      "type": "image",
+      "fileName": "s_11_sinif_trigonometrik_fonksiyonlar_iii_085.png",
+      "path": "Resources/Images/s_11_sinif_trigonometrik_fonksiyonlar_iii_085.png",
+      "hash": "69DEB76A09CD0B278502A17851858B9EDD0E64A0F3AE3722CF9A92CB2B6338B9"
+    },
+    {
+      "type": "image",
+      "fileName": "s_11_sinif_trigonometrik_fonksiyonlar_iii_086.png",
+      "path": "Resources/Images/s_11_sinif_trigonometrik_fonksiyonlar_iii_086.png",
+      "hash": "817053A324F6B965C7C17E0743ED849B0654AA95E2C531789BB8F6FA531AAB6C"
+    },
+    {
+      "type": "image",
+      "fileName": "s_11_sinif_trigonometrik_fonksiyonlar_iii_087.png",
+      "path": "Resources/Images/s_11_sinif_trigonometrik_fonksiyonlar_iii_087.png",
+      "hash": "53DD093D02C8C7F65F6C81CDDC6E80F14F56E08F5BFFCFA91330A7B13BE84359"
+    },
+    {
+      "type": "image",
+      "fileName": "s_11_sinif_trigonometrik_fonksiyonlar_iii_088.png",
+      "path": "Resources/Images/s_11_sinif_trigonometrik_fonksiyonlar_iii_088.png",
+      "hash": "50EFC862ABAFC233288BE97DF9B08FDFA7D8157B9CC06759C04C584E791E3313"
+    },
+    {
+      "type": "image",
+      "fileName": "s_11_sinif_trigonometrik_fonksiyonlar_iii_089.png",
+      "path": "Resources/Images/s_11_sinif_trigonometrik_fonksiyonlar_iii_089.png",
+      "hash": "BDE8AB721CB5AFDB9505A37F8ADA1B5C10FE5C6172D11B3BD911E90C898D4336"
+    },
+    {
+      "type": "image",
+      "fileName": "s_11_sinif_trigonometrik_fonksiyonlar_iii_090.png",
+      "path": "Resources/Images/s_11_sinif_trigonometrik_fonksiyonlar_iii_090.png",
+      "hash": "55F91BCD573BDD524B2985F418B628F3328770E3B396E003748E47EA1053A604"
+    },
+    {
+      "type": "image",
+      "fileName": "s_11_sinif_trigonometrik_fonksiyonlar_iii_091.png",
+      "path": "Resources/Images/s_11_sinif_trigonometrik_fonksiyonlar_iii_091.png",
+      "hash": "949B0D0E24E297524BF6394C7C5DE2AF3B8CDADEAF5CB9AF10892A7D80F9EB27"
+    },
+    {
+      "type": "image",
+      "fileName": "s_11_sinif_trigonometrik_fonksiyonlar_iii_092.png",
+      "path": "Resources/Images/s_11_sinif_trigonometrik_fonksiyonlar_iii_092.png",
+      "hash": "BB7CE9CB73F2F3651BF7091BB00C221801FE90852950C85CC8F806552263E547"
+    },
+    {
+      "type": "image",
+      "fileName": "s_11_sinif_trigonometrik_fonksiyonlar_iii_093.png",
+      "path": "Resources/Images/s_11_sinif_trigonometrik_fonksiyonlar_iii_093.png",
+      "hash": "FF63E39BF467FA1C2FBA67BBB571C5C3F5CACBE2C6BB71FCACE320ACA4FB4D32"
+    },
+    {
+      "type": "image",
+      "fileName": "s_11_sinif_trigonometrik_fonksiyonlar_iii_094.png",
+      "path": "Resources/Images/s_11_sinif_trigonometrik_fonksiyonlar_iii_094.png",
+      "hash": "5B6298E962CC58D5BF9521C9C184B86B0B6BBE5950CFCE9B92D5E31A6604443B"
+    },
+    {
+      "type": "image",
+      "fileName": "s_11_sinif_trigonometrik_fonksiyonlar_iii_095.png",
+      "path": "Resources/Images/s_11_sinif_trigonometrik_fonksiyonlar_iii_095.png",
+      "hash": "B0F8B9CC64F8404A9511BDA819EF1CACE5E1C86AB5F6DD8C88243545A0943DBC"
+    },
+    {
+      "type": "image",
+      "fileName": "s_11_sinif_trigonometrik_fonksiyonlar_iii_096.png",
+      "path": "Resources/Images/s_11_sinif_trigonometrik_fonksiyonlar_iii_096.png",
+      "hash": "69F3A393903BE603B2A4F4284DB82D92C3AB26235BEA029824DE392821CF85B9"
+    },
+    {
+      "type": "image",
+      "fileName": "s_11_sinif_trigonometrik_fonksiyonlar_iii_097.png",
+      "path": "Resources/Images/s_11_sinif_trigonometrik_fonksiyonlar_iii_097.png",
+      "hash": "6A2FBC320B79CFECF04C35DDBDAFBDF5DA8AA29171B2E7CA9C44BD7A560266D6"
+    },
+    {
+      "type": "image",
+      "fileName": "s_11_sinif_trigonometrik_fonksiyonlar_iii_098.png",
+      "path": "Resources/Images/s_11_sinif_trigonometrik_fonksiyonlar_iii_098.png",
+      "hash": "256884666B0837EA362AA2FAFC7F630398A019E67ECECEC2B4B5B8EC9792B305"
     },
     {
       "type": "image",
