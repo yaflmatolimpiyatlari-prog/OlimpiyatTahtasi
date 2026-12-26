@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T10:30:34.7790093Z",
+  "updatedAt": "2026-12-26T12:28:53.6306514Z",
   "files": [
     {
       "type": "json",
@@ -17,7 +17,7 @@
       "type": "json",
       "fileName": "AYT_Matematik.json",
       "path": "Resources/Raw/AYT_Matematik.json",
-      "hash": "EC6647EB70E10F2D9D2358CEEE3F94E331A3C76E7436098A4690458BF920D263"
+      "hash": "75C12849DBE6D8DDF14AA0B4F09F88A864F5C87A7F791BA37C90DA851AC8C2E5"
     },
     {
       "type": "json",
@@ -498,6 +498,450 @@
       "fileName": "ayt_ikinci_dereceden_denklemler_2_027.png",
       "path": "Resources/Images/ayt_ikinci_dereceden_denklemler_2_027.png",
       "hash": "836F67AF89AD61F4AD772076F76925BAC78D7AD42405BD7CFA23B6BD5CFAE920"
+    },
+    {
+      "type": "image",
+      "fileName": "ayt_ikinci_dereceden_esitsizlikler_001.png",
+      "path": "Resources/Images/ayt_ikinci_dereceden_esitsizlikler_001.png",
+      "hash": "56517EB93FF11DD9882124E564BEAF3ED9F8DC09E54154D21BA42AB8ACEA9DEB"
+    },
+    {
+      "type": "image",
+      "fileName": "ayt_ikinci_dereceden_esitsizlikler_002.png",
+      "path": "Resources/Images/ayt_ikinci_dereceden_esitsizlikler_002.png",
+      "hash": "0BE6BA9E7061D766A5325DEAA769447035D59F21039754A0D5FBFAAD749201E0"
+    },
+    {
+      "type": "image",
+      "fileName": "ayt_ikinci_dereceden_esitsizlikler_003.png",
+      "path": "Resources/Images/ayt_ikinci_dereceden_esitsizlikler_003.png",
+      "hash": "1BDF155C10550F371646E6D70729D820BA65F942A4AE5F96B90574E495B9FA5D"
+    },
+    {
+      "type": "image",
+      "fileName": "ayt_ikinci_dereceden_esitsizlikler_004.png",
+      "path": "Resources/Images/ayt_ikinci_dereceden_esitsizlikler_004.png",
+      "hash": "51AC25F258EF97FCB9B0CE591EE1734FF83423276E19D6CD067BF1BBD5003C47"
+    },
+    {
+      "type": "image",
+      "fileName": "ayt_ikinci_dereceden_esitsizlikler_005.png",
+      "path": "Resources/Images/ayt_ikinci_dereceden_esitsizlikler_005.png",
+      "hash": "8E0C4F59F320D472315CE29F5D23C189EBB5679335E3AD2A368B2D6E6D6658FF"
+    },
+    {
+      "type": "image",
+      "fileName": "ayt_ikinci_dereceden_esitsizlikler_006.png",
+      "path": "Resources/Images/ayt_ikinci_dereceden_esitsizlikler_006.png",
+      "hash": "3C3F5E1BA2291CD65BDECA1B12261C4FCEDFDB53063049AA8E39EC6EEA047245"
+    },
+    {
+      "type": "image",
+      "fileName": "ayt_ikinci_dereceden_esitsizlikler_007.png",
+      "path": "Resources/Images/ayt_ikinci_dereceden_esitsizlikler_007.png",
+      "hash": "C57F07996F8FC1798693C9EAAB031D12214438763737EEDD185AB42997A4BE1B"
+    },
+    {
+      "type": "image",
+      "fileName": "ayt_ikinci_dereceden_esitsizlikler_008.png",
+      "path": "Resources/Images/ayt_ikinci_dereceden_esitsizlikler_008.png",
+      "hash": "17244E983BA7A2B20743C4B3D48A949DC1B5D81DCB305F01B228512A416FF8CA"
+    },
+    {
+      "type": "image",
+      "fileName": "ayt_ikinci_dereceden_esitsizlikler_009.png",
+      "path": "Resources/Images/ayt_ikinci_dereceden_esitsizlikler_009.png",
+      "hash": "AF9FEB96877EB8E6B4E884DA7D0CDE9B7F7E1C0405AE8D4839E96CCA6B2744BB"
+    },
+    {
+      "type": "image",
+      "fileName": "ayt_ikinci_dereceden_esitsizlikler_010.png",
+      "path": "Resources/Images/ayt_ikinci_dereceden_esitsizlikler_010.png",
+      "hash": "1554B6F501D3CF1381BE83ADA18D32B76CDA40B558703A64B7531ECA1382E095"
+    },
+    {
+      "type": "image",
+      "fileName": "ayt_ikinci_dereceden_esitsizlikler_011.png",
+      "path": "Resources/Images/ayt_ikinci_dereceden_esitsizlikler_011.png",
+      "hash": "17586BAB36166DC1743422C19862A30C26222BE7CFE5B8C79659773AE835F106"
+    },
+    {
+      "type": "image",
+      "fileName": "ayt_ikinci_dereceden_esitsizlikler_012.png",
+      "path": "Resources/Images/ayt_ikinci_dereceden_esitsizlikler_012.png",
+      "hash": "82D86090FCB5D7B35C30CD5B99F3F76B1D457E4BE1963BBEDFABEEF11D2FEEA0"
+    },
+    {
+      "type": "image",
+      "fileName": "ayt_ikinci_dereceden_esitsizlikler_013.png",
+      "path": "Resources/Images/ayt_ikinci_dereceden_esitsizlikler_013.png",
+      "hash": "DC5E05EE406BF07FBB53E97252555C27AD28D67F77E136CE93C01E9DF683A671"
+    },
+    {
+      "type": "image",
+      "fileName": "ayt_ikinci_dereceden_esitsizlikler_014.png",
+      "path": "Resources/Images/ayt_ikinci_dereceden_esitsizlikler_014.png",
+      "hash": "3872A51E457E66226BA61213EA5C7DA536049708C300ABB9885905A12D46C39F"
+    },
+    {
+      "type": "image",
+      "fileName": "ayt_ikinci_dereceden_esitsizlikler_015.png",
+      "path": "Resources/Images/ayt_ikinci_dereceden_esitsizlikler_015.png",
+      "hash": "2606133380F764DC3834BF33A7B70CE3CFF602D7286268244DC574F01D5FA4E7"
+    },
+    {
+      "type": "image",
+      "fileName": "ayt_ikinci_dereceden_esitsizlikler_016.png",
+      "path": "Resources/Images/ayt_ikinci_dereceden_esitsizlikler_016.png",
+      "hash": "29C593B0D4205587B43690187BA2A43A878BAA7374D2696225B9A4E9260BF404"
+    },
+    {
+      "type": "image",
+      "fileName": "ayt_ikinci_dereceden_esitsizlikler_017.png",
+      "path": "Resources/Images/ayt_ikinci_dereceden_esitsizlikler_017.png",
+      "hash": "5A6675551B558843A85300933BCEA366A968FBA2D08570332E2B50F1DE48481C"
+    },
+    {
+      "type": "image",
+      "fileName": "ayt_ikinci_dereceden_esitsizlikler_018.png",
+      "path": "Resources/Images/ayt_ikinci_dereceden_esitsizlikler_018.png",
+      "hash": "FC504E89CC0B89B8EF3E819B5A3CB980713B0893A816DA1C067874797E763398"
+    },
+    {
+      "type": "image",
+      "fileName": "ayt_ikinci_dereceden_esitsizlikler_019.png",
+      "path": "Resources/Images/ayt_ikinci_dereceden_esitsizlikler_019.png",
+      "hash": "5CAEECE09E58F92798CD2946BAECF12B46CC73464FDE0721206BE6BFE8A42E1F"
+    },
+    {
+      "type": "image",
+      "fileName": "ayt_ikinci_dereceden_esitsizlikler_020.png",
+      "path": "Resources/Images/ayt_ikinci_dereceden_esitsizlikler_020.png",
+      "hash": "058AC78324DDD674357ED5964CDD6261E05AABEB7FBFB82AD8AA9B9374D09860"
+    },
+    {
+      "type": "image",
+      "fileName": "ayt_ikinci_dereceden_esitsizlikler_021.png",
+      "path": "Resources/Images/ayt_ikinci_dereceden_esitsizlikler_021.png",
+      "hash": "F8027515E58E24CEDB6D5F6DA2F6D27091B7BAE0555310CE6CA756002697EF25"
+    },
+    {
+      "type": "image",
+      "fileName": "ayt_ikinci_dereceden_esitsizlikler_022.png",
+      "path": "Resources/Images/ayt_ikinci_dereceden_esitsizlikler_022.png",
+      "hash": "A61920F278A7EAF117AC5FB8DF059477DC3F74EBB28A908507C459E51FDF4775"
+    },
+    {
+      "type": "image",
+      "fileName": "ayt_ikinci_dereceden_esitsizlikler_023.png",
+      "path": "Resources/Images/ayt_ikinci_dereceden_esitsizlikler_023.png",
+      "hash": "6C99CFDE10145660CD49B9F97581ABF466ACD920BA3579A672574AFD05203B53"
+    },
+    {
+      "type": "image",
+      "fileName": "ayt_ikinci_dereceden_esitsizlikler_024.png",
+      "path": "Resources/Images/ayt_ikinci_dereceden_esitsizlikler_024.png",
+      "hash": "79E4919CE504D80EC626E37F75FA6607469B6DDF0FBE05A23C652BF0BCAA74EC"
+    },
+    {
+      "type": "image",
+      "fileName": "ayt_ikinci_dereceden_esitsizlikler_025.png",
+      "path": "Resources/Images/ayt_ikinci_dereceden_esitsizlikler_025.png",
+      "hash": "96F7F59DCAC56DD26F2FB0E12C7F0B58C4E92B0DE4411BF8357EC2743C994FBB"
+    },
+    {
+      "type": "image",
+      "fileName": "ayt_ikinci_dereceden_esitsizlikler_026.png",
+      "path": "Resources/Images/ayt_ikinci_dereceden_esitsizlikler_026.png",
+      "hash": "BACD61501BB3D4C00D436F592D0C9E947C143A5B83D62C68D6E206009FE05F94"
+    },
+    {
+      "type": "image",
+      "fileName": "ayt_ikinci_dereceden_esitsizlikler_027.png",
+      "path": "Resources/Images/ayt_ikinci_dereceden_esitsizlikler_027.png",
+      "hash": "7FBF32998296B612D5014389E85B890713EF98B77B9DDFA01C8E469BE52096E6"
+    },
+    {
+      "type": "image",
+      "fileName": "ayt_ikinci_dereceden_esitsizlikler_028.png",
+      "path": "Resources/Images/ayt_ikinci_dereceden_esitsizlikler_028.png",
+      "hash": "5C813C9BE95EFD3C1A910409DA98F16CF9CB814449D8B56608A08C45F28D1CA8"
+    },
+    {
+      "type": "image",
+      "fileName": "ayt_ikinci_dereceden_esitsizlikler_029.png",
+      "path": "Resources/Images/ayt_ikinci_dereceden_esitsizlikler_029.png",
+      "hash": "2E2DD35B2CBAF03EBB3CCE2E7269FC49A294BCC3DBBE7DAEDCBC0BF1CC9CB5F6"
+    },
+    {
+      "type": "image",
+      "fileName": "ayt_ikinci_dereceden_esitsizlikler_030.png",
+      "path": "Resources/Images/ayt_ikinci_dereceden_esitsizlikler_030.png",
+      "hash": "B98EE4EC1ADE1D642E26DCC91DC2634E3717D761DB3A92A8CFE57BFDE707064A"
+    },
+    {
+      "type": "image",
+      "fileName": "ayt_ikinci_dereceden_esitsizlikler_031.png",
+      "path": "Resources/Images/ayt_ikinci_dereceden_esitsizlikler_031.png",
+      "hash": "CEA41030DDB2C49F1C53A4E7388E90A576D034EEA6336D9B4BD7EEE81381C82E"
+    },
+    {
+      "type": "image",
+      "fileName": "ayt_ikinci_dereceden_esitsizlikler_032.png",
+      "path": "Resources/Images/ayt_ikinci_dereceden_esitsizlikler_032.png",
+      "hash": "D6A539BF9020D7452317104592BCBA8F8F5023052827C4E2057680025F13E7F9"
+    },
+    {
+      "type": "image",
+      "fileName": "ayt_ikinci_dereceden_esitsizlikler_033.png",
+      "path": "Resources/Images/ayt_ikinci_dereceden_esitsizlikler_033.png",
+      "hash": "AD84EC7A43DE1D2FEE74D88B0C9F3E3128B8F3E4EB434C265CC6AE7C5832A7AA"
+    },
+    {
+      "type": "image",
+      "fileName": "ayt_ikinci_dereceden_esitsizlikler_034.png",
+      "path": "Resources/Images/ayt_ikinci_dereceden_esitsizlikler_034.png",
+      "hash": "F39261F0F7E03087AB747A3EF0B8A3678FD7AF0C6FD0114124279B00D0B8E988"
+    },
+    {
+      "type": "image",
+      "fileName": "ayt_ikinci_dereceden_esitsizlikler_035.png",
+      "path": "Resources/Images/ayt_ikinci_dereceden_esitsizlikler_035.png",
+      "hash": "D4656367913E97B80B4871ABD2F3848A7EC2F0F5CDDEF61678E9B9435C8F2F6C"
+    },
+    {
+      "type": "image",
+      "fileName": "ayt_ikinci_dereceden_esitsizlikler_036.png",
+      "path": "Resources/Images/ayt_ikinci_dereceden_esitsizlikler_036.png",
+      "hash": "A47D1B44EC2C48EC8EB3B9B3970E42CF4F9631EE46A114DFB2D844AE0682BD81"
+    },
+    {
+      "type": "image",
+      "fileName": "ayt_ikinci_dereceden_esitsizlikler_037.png",
+      "path": "Resources/Images/ayt_ikinci_dereceden_esitsizlikler_037.png",
+      "hash": "5D2CBBE1E4DAC9B9CFA2B8647BBC243B932C67ABC6E1C45F590FD34193B8837B"
+    },
+    {
+      "type": "image",
+      "fileName": "ayt_ikinci_dereceden_esitsizlikler_038.png",
+      "path": "Resources/Images/ayt_ikinci_dereceden_esitsizlikler_038.png",
+      "hash": "5F1A1E78EB2B4EF8BC69EEF2E1B53DBA515CC9C7953D90D0BC50898339480D9B"
+    },
+    {
+      "type": "image",
+      "fileName": "ayt_ikinci_dereceden_esitsizlikler_039.png",
+      "path": "Resources/Images/ayt_ikinci_dereceden_esitsizlikler_039.png",
+      "hash": "E5E4EC2754FFE3FCB167FD90965C7F23DC1609C1775C732AB5A64AA7DADD710C"
+    },
+    {
+      "type": "image",
+      "fileName": "ayt_ikinci_dereceden_esitsizlikler_040.png",
+      "path": "Resources/Images/ayt_ikinci_dereceden_esitsizlikler_040.png",
+      "hash": "C01CB5B40AD04F0AFF7982426869FCF0E356F111C003F0372A288A3D41CC5014"
+    },
+    {
+      "type": "image",
+      "fileName": "ayt_ikinci_dereceden_esitsizlikler_041.png",
+      "path": "Resources/Images/ayt_ikinci_dereceden_esitsizlikler_041.png",
+      "hash": "65DB655DDD67C7B12B9A0024E70A8327A3E30ECE407E30D71A9C898247ADBDCF"
+    },
+    {
+      "type": "image",
+      "fileName": "ayt_ikinci_dereceden_esitsizlikler_042.png",
+      "path": "Resources/Images/ayt_ikinci_dereceden_esitsizlikler_042.png",
+      "hash": "5F5A11FCFE0AC4633DE01F23C81F0CBE65A664AC24B1021E7CC33B543BB7DF30"
+    },
+    {
+      "type": "image",
+      "fileName": "ayt_ikinci_dereceden_esitsizlikler_043.png",
+      "path": "Resources/Images/ayt_ikinci_dereceden_esitsizlikler_043.png",
+      "hash": "AAB94F96CAA4215BCC77B8DE1BF7056168EE262CD04DF14A1DCF53FE965E8570"
+    },
+    {
+      "type": "image",
+      "fileName": "ayt_ikinci_dereceden_esitsizlikler_044.png",
+      "path": "Resources/Images/ayt_ikinci_dereceden_esitsizlikler_044.png",
+      "hash": "B76E094E40599ED9F1AC3F95B8BDD4020B527E23B7968383917FF1A4E1B23A28"
+    },
+    {
+      "type": "image",
+      "fileName": "ayt_ikinci_dereceden_esitsizlikler_045.png",
+      "path": "Resources/Images/ayt_ikinci_dereceden_esitsizlikler_045.png",
+      "hash": "686BAF92CBDCA4A1CE7BFA547556CF053FFAA0DBA4861A335A8EE8A684816AA7"
+    },
+    {
+      "type": "image",
+      "fileName": "ayt_ikinci_dereceden_esitsizlikler_046.png",
+      "path": "Resources/Images/ayt_ikinci_dereceden_esitsizlikler_046.png",
+      "hash": "2C9F362CCD4FC5BC5D4B5363622AEF09536A9255E08EA394AE9282A428E18516"
+    },
+    {
+      "type": "image",
+      "fileName": "ayt_ikinci_dereceden_esitsizlikler_047.png",
+      "path": "Resources/Images/ayt_ikinci_dereceden_esitsizlikler_047.png",
+      "hash": "93776EDC6E7EC7822285D7EB6992F1640B94268A81ACA736EEDD65BE48A6DD88"
+    },
+    {
+      "type": "image",
+      "fileName": "ayt_ikinci_dereceden_esitsizlikler_048.png",
+      "path": "Resources/Images/ayt_ikinci_dereceden_esitsizlikler_048.png",
+      "hash": "88CC9F5F7E36250A195DC3073A6F7B272698A0395BDD0EA99FE8310C6D104D22"
+    },
+    {
+      "type": "image",
+      "fileName": "ayt_ikinci_dereceden_esitsizlikler_049.png",
+      "path": "Resources/Images/ayt_ikinci_dereceden_esitsizlikler_049.png",
+      "hash": "D4DB9D3DDB9A50D4E0FCF97CAFA95DCE88439EB1F9810F9E95B0F70C2037C24E"
+    },
+    {
+      "type": "image",
+      "fileName": "ayt_ikinci_dereceden_esitsizlikler_050.png",
+      "path": "Resources/Images/ayt_ikinci_dereceden_esitsizlikler_050.png",
+      "hash": "88594366EB227947632DC0CCA9EFA731605AB5744D4529C292672259DD9BD9C7"
+    },
+    {
+      "type": "image",
+      "fileName": "ayt_ikinci_dereceden_esitsizlikler_051.png",
+      "path": "Resources/Images/ayt_ikinci_dereceden_esitsizlikler_051.png",
+      "hash": "70165B64F351D4DF13964658AD2F20661DFF938448E0568D9B839410F5EEBCEA"
+    },
+    {
+      "type": "image",
+      "fileName": "ayt_ikinci_dereceden_esitsizlikler_052.png",
+      "path": "Resources/Images/ayt_ikinci_dereceden_esitsizlikler_052.png",
+      "hash": "3637574CA4466B391D26B49A7609507B95AE0B19513ADF950204315685938B97"
+    },
+    {
+      "type": "image",
+      "fileName": "ayt_ikinci_dereceden_esitsizlikler_053.png",
+      "path": "Resources/Images/ayt_ikinci_dereceden_esitsizlikler_053.png",
+      "hash": "8EE48184A62D875977AB508E4E7F3FBE579A6E33D25A9745E9595C0446664BA9"
+    },
+    {
+      "type": "image",
+      "fileName": "ayt_ikinci_dereceden_esitsizlikler_054.png",
+      "path": "Resources/Images/ayt_ikinci_dereceden_esitsizlikler_054.png",
+      "hash": "1A76AE44D2207C67B901A48BEF499D636324886F891E2991AD6651AF03967DBC"
+    },
+    {
+      "type": "image",
+      "fileName": "ayt_ikinci_dereceden_esitsizlikler_055.png",
+      "path": "Resources/Images/ayt_ikinci_dereceden_esitsizlikler_055.png",
+      "hash": "9C00B1C75B58698CFB90D269C17CCE745DF473DAC1299F05375D5DD7008FC3DB"
+    },
+    {
+      "type": "image",
+      "fileName": "ayt_ikinci_dereceden_esitsizlikler_056.png",
+      "path": "Resources/Images/ayt_ikinci_dereceden_esitsizlikler_056.png",
+      "hash": "D50FF81DE567F955D94D34DF414FA66BCAAD6863417E0D219869AF410D4E3C5F"
+    },
+    {
+      "type": "image",
+      "fileName": "ayt_ikinci_dereceden_esitsizlikler_057.png",
+      "path": "Resources/Images/ayt_ikinci_dereceden_esitsizlikler_057.png",
+      "hash": "F0788147C57E96F83C90B73D42BD91B8DA0DC5DFCBA59537DCD91840362D10ED"
+    },
+    {
+      "type": "image",
+      "fileName": "ayt_ikinci_dereceden_esitsizlikler_058.png",
+      "path": "Resources/Images/ayt_ikinci_dereceden_esitsizlikler_058.png",
+      "hash": "618D585D1AF397C4C602158B92DDE96421AB9574CC17BA92E691F1820F3049E7"
+    },
+    {
+      "type": "image",
+      "fileName": "ayt_ikinci_dereceden_esitsizlikler_059.png",
+      "path": "Resources/Images/ayt_ikinci_dereceden_esitsizlikler_059.png",
+      "hash": "905F2E27CF658946B836FDB6D82682CC3743E9B9C6B2D5A3A6BA7553D1209AD4"
+    },
+    {
+      "type": "image",
+      "fileName": "ayt_ikinci_dereceden_esitsizlikler_060.png",
+      "path": "Resources/Images/ayt_ikinci_dereceden_esitsizlikler_060.png",
+      "hash": "DEC3E5D2248D0C5762A2FA0468005287F023AE8F7456ED835A0BA3674DEBD024"
+    },
+    {
+      "type": "image",
+      "fileName": "ayt_ikinci_dereceden_esitsizlikler_061.png",
+      "path": "Resources/Images/ayt_ikinci_dereceden_esitsizlikler_061.png",
+      "hash": "54E9454C899B0E3919DA5220E30F935A1C6F414C3F371F9F9772D2E1657C224B"
+    },
+    {
+      "type": "image",
+      "fileName": "ayt_ikinci_dereceden_esitsizlikler_062.png",
+      "path": "Resources/Images/ayt_ikinci_dereceden_esitsizlikler_062.png",
+      "hash": "3A2D0B1A804E85656A52980928DC429819765B9AFC29451E29AD4B6C015D3D07"
+    },
+    {
+      "type": "image",
+      "fileName": "ayt_ikinci_dereceden_esitsizlikler_063.png",
+      "path": "Resources/Images/ayt_ikinci_dereceden_esitsizlikler_063.png",
+      "hash": "B9C60AB2AEC8A48A32B6286B6FF1D59DDD618B3C0559BA7D4ADB7EB51FEEA351"
+    },
+    {
+      "type": "image",
+      "fileName": "ayt_ikinci_dereceden_esitsizlikler_064.png",
+      "path": "Resources/Images/ayt_ikinci_dereceden_esitsizlikler_064.png",
+      "hash": "446C24C6DAD6886C84D813399C9D819A205732FACFF7B4F92DB0AD211FE5F8A4"
+    },
+    {
+      "type": "image",
+      "fileName": "ayt_ikinci_dereceden_esitsizlikler_065.png",
+      "path": "Resources/Images/ayt_ikinci_dereceden_esitsizlikler_065.png",
+      "hash": "599B576BF55837CFE485CB167FD05AC92110CE85485689FDC89BE5A89B88B633"
+    },
+    {
+      "type": "image",
+      "fileName": "ayt_ikinci_dereceden_esitsizlikler_066.png",
+      "path": "Resources/Images/ayt_ikinci_dereceden_esitsizlikler_066.png",
+      "hash": "7D77ACC09C2A7817FA895CA0B64544A54E6BDE27D785C4D5EB3BD385FB28F52B"
+    },
+    {
+      "type": "image",
+      "fileName": "ayt_ikinci_dereceden_esitsizlikler_067.png",
+      "path": "Resources/Images/ayt_ikinci_dereceden_esitsizlikler_067.png",
+      "hash": "58A98D78A1BE71EFA8FCF502FEC0D7E7BB38FC4495E873675DAAF2679479B00D"
+    },
+    {
+      "type": "image",
+      "fileName": "ayt_ikinci_dereceden_esitsizlikler_068.png",
+      "path": "Resources/Images/ayt_ikinci_dereceden_esitsizlikler_068.png",
+      "hash": "165AC323794AD1233BC7C2853494B69C0E022A30E539778B50B35398B14B82F9"
+    },
+    {
+      "type": "image",
+      "fileName": "ayt_ikinci_dereceden_esitsizlikler_069.png",
+      "path": "Resources/Images/ayt_ikinci_dereceden_esitsizlikler_069.png",
+      "hash": "00888870C2B6EB052F02C7C383078D930D1AF06F83B75FD806F1CF7A12816333"
+    },
+    {
+      "type": "image",
+      "fileName": "ayt_ikinci_dereceden_esitsizlikler_070.png",
+      "path": "Resources/Images/ayt_ikinci_dereceden_esitsizlikler_070.png",
+      "hash": "50ADFC636EE7B7564988E6C0C0A902E7EA08C5A0E988A45B9AA13F9F1ACAE360"
+    },
+    {
+      "type": "image",
+      "fileName": "ayt_ikinci_dereceden_esitsizlikler_071.png",
+      "path": "Resources/Images/ayt_ikinci_dereceden_esitsizlikler_071.png",
+      "hash": "46757DE6640B26987A69B1E4CCDABE2D561DF6B2D9938A4A6DB3B0903A3102BA"
+    },
+    {
+      "type": "image",
+      "fileName": "ayt_ikinci_dereceden_esitsizlikler_072.png",
+      "path": "Resources/Images/ayt_ikinci_dereceden_esitsizlikler_072.png",
+      "hash": "C1F1DC137E2EEA68E9E5CA0463BDBCEEC744E1A764E1091E70FCF34510DB382E"
+    },
+    {
+      "type": "image",
+      "fileName": "ayt_ikinci_dereceden_esitsizlikler_073.png",
+      "path": "Resources/Images/ayt_ikinci_dereceden_esitsizlikler_073.png",
+      "hash": "8B31ED0868D98BBB01818322BF2160880A2ABF89D4E9A5112280913D6DB691CF"
+    },
+    {
+      "type": "image",
+      "fileName": "ayt_ikinci_dereceden_esitsizlikler_074.png",
+      "path": "Resources/Images/ayt_ikinci_dereceden_esitsizlikler_074.png",
+      "hash": "F5C057A60019F4E9956B85D8C4960D24491FC292917BA0E540ECD09C40CFD8E3"
     },
     {
       "type": "image",
